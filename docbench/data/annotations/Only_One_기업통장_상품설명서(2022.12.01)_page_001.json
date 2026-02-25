@@ -1,0 +1,200 @@
+{
+  "doc_id": "Only_One_기업통장_상품설명서(2022.12.01)_page_001",
+  "page_info": {
+    "image_path": "Only_One_기업통장_상품설명서(2022.12.01)_page_001.png",
+    "source_file": "Only_One_기업통장_상품설명서(2022.12.01).pdf",
+    "page_no": 1,
+    "width": 2481,
+    "height": 3508,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "header",
+      "poly": [
+        144.0,
+        149.0,
+        1173.0,
+        149.0,
+        1173.0,
+        343.0,
+        144.0,
+        343.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "BNK 부산은행\n준법감시인 심의필 2022-1500 심의일자 2022.11.28\n유효기일 2022.12.01 ~ 2023.11.30"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "text_block",
+      "poly": [
+        2074.0,
+        106.0,
+        2331.0,
+        106.0,
+        2331.0,
+        367.0,
+        2074.0,
+        367.0
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_header_image_box_2074_106_2331_367.jpg\" alt=\"Image\" width=\"10%\" />\n\nwww.busanbank.co.kr BNIK 早산은행\n\n</div>"
+    },
+    {
+      "anno_id": 3,
+      "category_type": "title",
+      "poly": [
+        655.0,
+        397.0,
+        1819.0,
+        397.0,
+        1819.0,
+        499.0,
+        655.0,
+        499.0
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "Only One 기업통장 상품설명서"
+    },
+    {
+      "anno_id": 4,
+      "category_type": "text_block",
+      "poly": [
+        162.0,
+        541.0,
+        2329.0,
+        541.0,
+        2329.0,
+        870.0,
+        162.0,
+        870.0
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "이 설명서는 금융소비자의 권익 보호 및 예금 상품에 대한 이해 증진을 위하여「금융소비자\n\n보호에 관한 법률 및 관련 규정에 의거, 은행의 내부 통제절차를 거쳐 예금상품의 주요\n\n내용을 쉽게 이해할 수 있도록 작성한 자료입니다.\n\n인터넷뱅킹 등 비대면채널을 통해 가입하거나 통장 미발행 요청 시에는 통장 또는 증서가\n\n교부되지 않습니다."
+    },
+    {
+      "anno_id": 5,
+      "category_type": "text_block",
+      "poly": [
+        158.0,
+        928.0,
+        800.0,
+        928.0,
+        800.0,
+        1010.0,
+        158.0,
+        1010.0
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "1 상품 개요 및 특징"
+    },
+    {
+      "anno_id": 6,
+      "category_type": "text_block",
+      "poly": [
+        143.0,
+        1041.0,
+        885.0,
+        1041.0,
+        885.0,
+        1104.0,
+        143.0,
+        1104.0
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "▶ 상품명 : Only One 기업통장"
+    },
+    {
+      "anno_id": 7,
+      "category_type": "text_block",
+      "poly": [
+        142.0,
+        1116.0,
+        2139.0,
+        1116.0,
+        2139.0,
+        1248.0,
+        142.0,
+        1248.0
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "▶ 상품특징 : 기업과 관련된 모든 자금을 하나의 통장에서 효율적으로 관리할 수 있는 부산은행 대표 주거래 기업통장"
+    },
+    {
+      "anno_id": 8,
+      "category_type": "text_block",
+      "poly": [
+        163.0,
+        1313.0,
+        707.0,
+        1313.0,
+        707.0,
+        1396.0,
+        163.0,
+        1396.0
+      ],
+      "order": 8,
+      "ignore": false,
+      "text": "2 거래 조건"
+    },
+    {
+      "anno_id": 9,
+      "category_type": "text_block",
+      "poly": [
+        140.0,
+        1427.0,
+        2331.0,
+        1427.0,
+        2331.0,
+        1562.0,
+        140.0,
+        1562.0
+      ],
+      "order": 9,
+      "ignore": false,
+      "text": "금리 등 아래의 내용은 고객의 이해를 돕기 위하여 계약 전에 제공되는 자료로 실제 계약\n\n내용은 수령하시는 통장이나 증서 또는 비대면 채널의 계좌상세조회에 따릅니다."
+    },
+    {
+      "anno_id": 10,
+      "category_type": "table",
+      "poly": [
+        144.0,
+        1579.0,
+        2335.0,
+        1579.0,
+        2335.0,
+        3370.0,
+        144.0,
+        3370.0
+      ],
+      "order": 10,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>구분</td><td colspan=\"3\">내용</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>가입대상</td><td colspan=\"3\">☑ 실명의 법인 (법인으로 보는 단체 포함, 1인 1계좌)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>가입금액</td><td colspan=\"3\">☑ 제한없음</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>상품유형</td><td colspan=\"3\">☑ 보통예금, 기업자유예금</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>거래방법</td><td colspan=\"3\">☑ 신규 : 영업점☑ 해지 : 영업점, 모바일뱅킹, 인터넷뱅킹</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>기본이율</td><td colspan=\"3\">☑ 연 0.01% (보통예금, 기업자유예금)</td></tr><tr><td rowspan=\"4\">이자지급시기 및 산출근거</td><td colspan=\"3\">☑ 예금일부터 지급일 전일까지(결산시에는 지난 결산일부터 이번 결산일 전일까지)를 이자계산 기간으로 하고 매일의 최종잔액을 평균하여 결산일 현재 영업점 및 인터넷 홈페이지에 고시한 예금 과목별 이율을 적용하여 결산일에 원금에 더하여 지급합니다.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>구분</td><td style='text-align: center; word-wrap: break-word;'>보통예금</td><td style='text-align: center; word-wrap: break-word;'>기업자유예금</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>이자결산일</td><td style='text-align: center; word-wrap: break-word;'>매년 5월, 11월의 셋째 일요일</td><td style='text-align: center; word-wrap: break-word;'>매년 3월, 6월, 9월, 12월의 셋째 일요일</td></tr><tr><td colspan=\"3\">※ 예금의 이자는 최종거래일로부터 5년이 경과한 날부터는 이자에 원금을 더하지 않고, 계좌해지 또는 추가 입출금 거래 발생일에 일괄 계산하여 지급할 수 있습니다.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>원금 및 이자 지급 제한</td><td colspan=\"3\">☑ 계좌에 압류, 가압류, 질권설정 등이 등록될 경우 원금 및 이자 지급 제한※ 민사집행법에 따라 최저생계비 이하 등 압류금지채권에 해당하는 경우에는 법원에 압류금지채권 범위 변경 신청 등을 통해 압류를 취소할 수 있습니다.☑ 예금잔액증명서 발급 당일에는 입금·출금 이체 등 잔액 변동 불가☑ 통장이 ‘전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법’에서 정의한 피해의심거래계좌 및 사기이용계좌로 이용될 경우 이체, 송금 지연, 지급정지 등의 금융거래 제한조치를 할 수 있습니다.</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td></td><td>구 분</td><td></td><td></td><td>내 용</td><td></td></tr><tr><td>가입대상</td><td></td><td></td><td>▣ 실명의 법인 (법인으로 보는 단체 포함, 1인 1계좌)</td><td></td><td></td></tr><tr><td>가입금액</td><td></td><td></td><td>▣ 제한없음</td><td></td><td></td></tr><tr><td>상품유형</td><td></td><td></td><td>▣ 보통예금, 기업자유예금</td><td></td><td></td></tr><tr><td>거래방법</td><td></td><td></td><td>▣ 신규 : 영업점\n▣ 해지 : 영업점, 모바일뱅킹, 인터넷뱅킹</td><td></td><td></td></tr><tr><td>기본이율</td><td></td><td></td><td>▣ 연 0.01% (보통예금, 기업자유예금)</td><td></td><td></td></tr><tr><td>이자지급시기\n및\n산출근거</td><td></td><td></td><td>▣ 예금일부터 지급일 전일까지(결산시에는 지난 결산일부터 이번 결산일 전일\n까지)를 이자계산 기간으로 하고 매일의 최종잔액을 평균하여 결산일\n현재 영업점 및 인터넷 홈페이지에 고시한 예금 과목별 이율을 적용\n하여 결산일에 원금에 더하여 지급합니다.\n구분 보통예금 기업자유예금\n매년 5 월, 11 월의 매년 3 월, 6 월, 9 월,\n이자결산일\n셋째 일요일 12 월의 셋째 일요일\n※ 예금의 이자는 최종거래일로부터 5 년이 경과한 날부터는 이자에 원금을 더하지 않고,\n계좌해지 또는 추가 입출금 거래 발생일에 일괄 계산하여 지급할 수 있습니다.</td><td></td><td></td></tr><tr><td>원금 및 이자\n지급 제한</td><td></td><td></td><td>▣ 계좌에 압류, 가압류, 질권설정 등이 등록될 경우 원금 및 이자 지급 제한\n※ 민사집행법에 따라 최저생계비 이하 등 압류금지채권에 해당하는 경우에는 법원에 압류\n금지채권 범위 변경 신청 등을 통해 압류를 취소할 수 있습니다.\n▣ 예금잔액증명서 발급 당일에는 입금·출금 이체 등 잔액 변동 불가\n▣ 통장이 ‘전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법’에서\n정의한 피해의심거래계좌 및 사기이용계좌로 이용될 경우 이체, 송금\n지연, 지급정지 등의 금융거래 제한조치를 할 수 있습니다.</td><td></td><td></td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,251 @@
+{
+  "doc_id": "2030_부산월드엑스포적금_상품설명서(2022.10.17) (1)_page_001",
+  "page_info": {
+    "image_path": "2030_부산월드엑스포적금_상품설명서(2022.10.17) (1)_page_001.png",
+    "source_file": "2030_부산월드엑스포적금_상품설명서(2022.10.17) (1).pdf",
+    "page_no": 1,
+    "width": 2481,
+    "height": 3508,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "header",
+      "poly": [
+        162.0,
+        154.0,
+        703.0,
+        154.0,
+        703.0,
+        241.0,
+        162.0,
+        241.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "BNK 부산은행"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "header",
+      "poly": [
+        144.0,
+        256.0,
+        1170.0,
+        256.0,
+        1170.0,
+        368.0,
+        144.0,
+        368.0
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "준법감시인 심의필 2022-1302 심의일자 2022.10.14\n유효기일 2022.10.17 ~ 2023.09.30"
+    },
+    {
+      "anno_id": 3,
+      "category_type": "text_block",
+      "poly": [
+        2075.0,
+        108.0,
+        2331.0,
+        108.0,
+        2331.0,
+        367.0,
+        2075.0,
+        367.0
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_header_image_box_2075_108_2331_367.jpg\" alt=\"Image\" width=\"10%\" />\n\nKOR BNIK 부산은행\nwww.busanbank.co.kr\n\n</div>"
+    },
+    {
+      "anno_id": 4,
+      "category_type": "title",
+      "poly": [
+        535.0,
+        419.0,
+        1941.0,
+        419.0,
+        1941.0,
+        520.0,
+        535.0,
+        520.0
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "2030부산월드엑스포적금상품설명서"
+    },
+    {
+      "anno_id": 5,
+      "category_type": "text_block",
+      "poly": [
+        148.0,
+        567.0,
+        2328.0,
+        567.0,
+        2328.0,
+        763.0,
+        148.0,
+        763.0
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "이 설명서는 금융소비자의 권익 보호 및 예금 상품에 대한 이해 증진을 위하여「금융소비자\n\n보호에 관한 법률 및 관련 규정에 의거, 은행의 내부 통제절차를 거쳐 예금상품의 주요\n\n내용을 쉽게 이해할 수 있도록 작성한 자료입니다."
+    },
+    {
+      "anno_id": 6,
+      "category_type": "text_block",
+      "poly": [
+        155.0,
+        766.0,
+        2306.0,
+        766.0,
+        2306.0,
+        890.0,
+        155.0,
+        890.0
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "인터넷뱅킹 등 비대면채널을 통해 가입하거나 통장 미발행 요청 시에는 통장 또는 증서가 교부되지 않습니다."
+    },
+    {
+      "anno_id": 7,
+      "category_type": "text_block",
+      "poly": [
+        170.0,
+        936.0,
+        770.0,
+        936.0,
+        770.0,
+        1012.0,
+        170.0,
+        1012.0
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "1 상품 개요 및 특징"
+    },
+    {
+      "anno_id": 8,
+      "category_type": "text_block",
+      "poly": [
+        145.0,
+        1051.0,
+        979.0,
+        1051.0,
+        979.0,
+        1111.0,
+        145.0,
+        1111.0
+      ],
+      "order": 8,
+      "ignore": false,
+      "text": "▶ 상품명 : 2030 부산월드엑스포적금"
+    },
+    {
+      "anno_id": 9,
+      "category_type": "text_block",
+      "poly": [
+        147.0,
+        1118.0,
+        1569.0,
+        1118.0,
+        1569.0,
+        1180.0,
+        147.0,
+        1180.0
+      ],
+      "order": 9,
+      "ignore": false,
+      "text": "▶ 상품특징 : 2030 년 월드엑스포의 부산 유치를 기원하는 상품"
+    },
+    {
+      "anno_id": 10,
+      "category_type": "text_block",
+      "poly": [
+        167.0,
+        1218.0,
+        653.0,
+        1218.0,
+        653.0,
+        1291.0,
+        167.0,
+        1291.0
+      ],
+      "order": 10,
+      "ignore": false,
+      "text": "2 거래 조건"
+    },
+    {
+      "anno_id": 11,
+      "category_type": "text_block",
+      "poly": [
+        140.0,
+        1324.0,
+        2304.0,
+        1324.0,
+        2304.0,
+        1458.0,
+        140.0,
+        1458.0
+      ],
+      "order": 11,
+      "ignore": false,
+      "text": "금리 등 아래의 내용은 고객의 이해를 돕기 위하여 계약 전에 제공되는 자료로 실제 계약 내용은 수령하시는 통장이나 증서 또는 비대면 채널의 계좌상세조회에 따릅니다."
+    },
+    {
+      "anno_id": 12,
+      "category_type": "text_block",
+      "poly": [
+        1668.0,
+        1458.0,
+        2333.0,
+        1458.0,
+        2333.0,
+        1511.0,
+        1668.0,
+        1511.0
+      ],
+      "order": 12,
+      "ignore": false,
+      "text": "(2022.10.17 현재,단위:연,세전)"
+    },
+    {
+      "anno_id": 13,
+      "category_type": "table",
+      "poly": [
+        144.0,
+        1494.0,
+        2334.0,
+        1494.0,
+        2334.0,
+        3162.0,
+        144.0,
+        3162.0
+      ],
+      "order": 13,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>구 분</td><td style='text-align: center; word-wrap: break-word;'>내 용</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>가입대상</td><td style='text-align: center; word-wrap: break-word;'>☐ 실명의 개인 (1인 1계좌)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>상품유형</td><td style='text-align: center; word-wrap: break-word;'>☐ 정기적금 (자유적립식)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>가입금액</td><td style='text-align: center; word-wrap: break-word;'>☐ 1천원 이상 3백만원 이하 (천 원 단위)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>계약기간</td><td style='text-align: center; word-wrap: break-word;'>☐ 18개월 이상 36개월 이하 (월 단위)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>거래방법</td><td style='text-align: center; word-wrap: break-word;'>☐ 신규 : 영업점, 모바일뱅킹☐ 해지 : 영업점, 모바일뱅킹, 인터넷뱅킹</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>이자지급시기</td><td style='text-align: center; word-wrap: break-word;'>☐ 만기일시지급식 : 만기(후) 또는 중도해지 요청시 이자를 지급</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>원금 및 이자 지급제한</td><td style='text-align: center; word-wrap: break-word;'>☐ 계좌에 압류, 가압류, 질권설정 등이 등록될 경우 원금 및 이자 지급 제한 ※ 민사집행법에 따라 최저생계비 이하 등 압류금지채권에 해당하는 경우에는 법원에 압류금지채권 범위 변경 신청 등을 통해 압류를 취소할 수 있습니다.☐ 예금잔액증명서 발급 당일에는 입금 · 출금 이체 등 잔액 변동 불가</td></tr><tr><td rowspan=\"5\">기본이율</td><td style='text-align: center; word-wrap: break-word;'>☐ 신규가입일 당시 영업점 및 인터넷 홈페이지에 고시한 계약기간별 기본 이율 적용</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>구 분 기본이율</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>18개월 이상 24개월 미만 연 3.65%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>24개월 이상 30개월 미만 연 3.75%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>30개월 이상 36개월 이하 연 3.85%</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td></td><td>구 분</td><td></td><td></td><td>내 용</td><td></td></tr><tr><td>가입대상</td><td></td><td></td><td>▣ 실명의 개인 (1인 1계좌)</td><td></td><td></td></tr><tr><td>상품유형</td><td></td><td></td><td>▣ 정기적금 (자유적립식)</td><td></td><td></td></tr><tr><td>가입금액</td><td></td><td></td><td>▣ 1천원 이상 3백만원 이하 (천 원 단위)</td><td></td><td></td></tr><tr><td>계약기간</td><td></td><td></td><td>▣ 18 개월 이상 36 개월 이하 (월 단위)</td><td></td><td></td></tr><tr><td>거래방법</td><td></td><td></td><td>▣ 신규 : 영업점, 모바일뱅킹\n▣ 해지 : 영업점, 모바일뱅킹, 인터넷뱅킹</td><td></td><td></td></tr><tr><td>이자지급시기</td><td></td><td></td><td>▣ 만기일시지급식 : 만기(후) 또는 중도해지 요청시 이자를 지급</td><td></td><td></td></tr><tr><td>원금 및 이자\n지급제한</td><td></td><td></td><td>▣ 계좌에 압류, 가압류, 질권설정 등이 등록될 경우 원금 및 이자 지급 제한\n※ 민사집행법에 따라 최저생계비 이하 등 압류금지채권에 해당하는 경우에는 법원에 압류\n금지채권 범위 변경 신청 등을 통해 압류를 취소할 수 있습니다.\n▣ 예금잔액증명서 발급 당일에는 입금·출금 이체 등 잔액 변동 불가</td><td></td><td></td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    }
+  ],
+  "relations": []
+}

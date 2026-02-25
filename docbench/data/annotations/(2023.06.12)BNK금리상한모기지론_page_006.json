@@ -1,0 +1,47 @@
+{
+  "doc_id": "(2023.06.12)BNK금리상한모기지론_page_006",
+  "page_info": {
+    "image_path": "(2023.06.12)BNK금리상한모기지론_page_006.png",
+    "source_file": "(2023.06.12)BNK금리상한모기지론.pdf",
+    "page_no": 6,
+    "width": 3508,
+    "height": 2481,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "table",
+      "poly": [
+        164.0,
+        300.0,
+        3427.0,
+        300.0,
+        3427.0,
+        1163.0,
+        164.0,
+        1163.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan=\"3\"></td><td rowspan=\"3\"></td><td style='text-align: center; word-wrap: break-word;'>연체가산금리</td><td style='text-align: center; word-wrap: break-word;'>비고</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3.00%</td><td style='text-align: center; word-wrap: break-word;'>최고율 15.00% (단, 대출금리가 최고 연체이율 이상일 경우:대출금리 +2.00%적용)</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan=\"2\">대출원금, 이자 등을 3개월 이상 연체한 경우에는 3개월이 되는 날을 등록사유 발생일로 하여 그 때부터 7영업일 이내에「신용정보관리규약」에서 정한 ‘연체 등’ 정보거래처로 등록되어 금융거래제약 등 불이익을 받을 수 있습니다. 상환 능력에 비해 대출금이 과도할 경우 신용평점이 하락할 수 있으며, 신용평점 하락에 따라금융거래 제약 등 불이익을 받으실 수 있습니다. 납부해야할 원리금이 연체될 경우 계약만료 기한이 도래하기 전 모든 원리금을 변제 해야할 의무가 발생할 수 있습니다.</td><td rowspan=\"5\"></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>20. 본공시내용의유효기간</td><td colspan=\"3\">2023.06.19~2024.06.18</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>21. 가게대출상품설명서</td><td colspan=\"3\">“별첨”</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>22. 은행여신거래기본약관(가계용)</td><td colspan=\"3\">“별첨”</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>23. 공시 승인번호</td><td colspan=\"3\">· 부산은행 준법감시인 심의필 2023-1042 (심의일자:2023.06.15)</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td></td><td>연체가산금리 비고\n3.00% 최고율 15.00%\n(단, 대출금리가 최고 연체이율 이상일 경우:대출금리 +2.00%적용)\n￭ 대출원금, 이자 등을 3개월 이상 연체한 경우에는 3개월이 되는 날을 등록사유 발생일로 하여 그 때부터 7영업일 이내에\n「신용정보관리규약」에서 정한 ‘연체 등’ 정보거래처로 등록되어 금융거래제약 등 불이익을 받을 수 있습니다.\n￭ 상환 능력에 비해 대출금이 과도할 경우 신용평점이 하락할 수 있으며, 신용평점 하락에 따라금융거래 제약 등 불이익을\n받으실 수 있습니다.\n￭ 납부해야할 원리금이 연체될 경우 계약만료 기한이 도래하기 전 모든 원리금을 변제 해야할 의무가 발생하 수 있습니다.</td><td>연체가산금리</td><td>비고</td></tr><tr><td></td><td></td><td>3.00%</td><td>최고율 15.00%\n(단, 대출금리가 최고 연체이율 이상일 경우:대출금리 +2.00%적용)</td></tr><tr><td>20. 본공시내용의유효기간</td><td>2023.06.19~2024.06.18</td><td></td><td></td></tr><tr><td>21. 가계대출상품설명서</td><td>“별첨”</td><td></td><td></td></tr><tr><td>22. 은행여신거래기본약관(가\n계용)</td><td>“별첨”</td><td></td><td></td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    }
+  ],
+  "relations": []
+}

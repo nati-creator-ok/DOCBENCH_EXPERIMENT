@@ -1,0 +1,47 @@
+{
+  "doc_id": "(2023.06.12)BNK금리상한모기지론_page_001",
+  "page_info": {
+    "image_path": "(2023.06.12)BNK금리상한모기지론_page_001.png",
+    "source_file": "(2023.06.12)BNK금리상한모기지론.pdf",
+    "page_no": 1,
+    "width": 3508,
+    "height": 2481,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "table",
+      "poly": [
+        166.0,
+        304.0,
+        3344.0,
+        304.0,
+        3344.0,
+        1855.0,
+        166.0,
+        1855.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>상품명</td><td style='text-align: center; word-wrap: break-word;'>BNK 금리상한 모기지론</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1. 상품특징</td><td style='text-align: center; word-wrap: break-word;'>일정기간(5년)동안 대출금리의 상한폭을 설정하여 중, 단기 금리상승에 대한 위험을 회피할 수 있는 고정금리의 혜택과 시장금리하락 시에는 이자부담을 줄이는 변동금리의 혜택을 동시에 누릴 수 있는 상품 * 대출취급일로부터 5년까지는 기준금리 등의 상승에 불구하고 금리상승폭 제한 (금리상한폭은 2.00%이하 이면서 연간 금리상한폭은 0.50%이내)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2. 대출신청자격</td><td style='text-align: center; word-wrap: break-word;'>본인 또는 제3자가 개인명의의 주택을 담보제공(후취포함)하고 대출을 받고자 하는 개인고객</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3. 대출거래 제한 사항</td><td style='text-align: center; word-wrap: break-word;'>1. 당행의 대출 심사기준과 고객 신용도 등에 따라 대출 여부 및 대출금액이 결정됩니다. 2. 주택담보대출은 LTV 및 DTI 허용한도 내에서 운용할 수 있습니다.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4. 대출대상 주택</td><td style='text-align: center; word-wrap: break-word;'>공부상 주택이고 실제 주거용으로 이용되는 주택으로 종류, 구조 및 면적은 제한 없음. 단, 복합용도 건물인 경우 주거전용면적이 건물 전용면적의 1/2이상 이어야 함.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5. 대출한도</td><td style='text-align: center; word-wrap: break-word;'>• 담보물건 소재지역, 주택담보대출 보유여부, 서민실수요자 여부에 따라 담보인정비율 최대 80% 적용가능 - 대출한도: (담보물감정금액 X 담보인정비율) - 선순위채권 - 소액보증금 + 보증서 또는 보험금액 - 최소 대출금액: 1백만원 이상</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6. 상환조건 / 대출기간</td><td style='text-align: center; word-wrap: break-word;'>• 원금균등, 원리금균등 분할상환: 10년 이상 40년 이내 (거치기간: 비거치식 또는 1년)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>7. 원리금 상환방법</td><td style='text-align: center; word-wrap: break-word;'>☐ 개별거래 • 원금균등 분할상환방식: 매월 정해진 날짜에 주기적으로 원금을 균등하게 상환하고 대출잔액에 대하여 매월 후취 • 원리금균등 분할상환방식: 매월 정해진 날짜에 주기적으로 원금과 이자를 균등하게 상환 ※ 휴일 대출원금 또는 이자 상환 가능</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>1. 상품특징</td><td>일정기간(5년)동안 대출금리의 상한폭을 설정하여 중, 단기 금리상승에 대한 위험을 회피할 수 있는 고정금리의 혜택과 시장금리\n하락 시에는 이자부담을 줄이는 변동금리의 혜택을 동시에 누릴 수 있는 상품\n* 대출취급일로부터 5년까지는 기준금리 등의 상승에 불구하고 금리상승폭 제한\n(금리상한폭은 2.00%이하 이면서 연간 금리상한폭은 0.50%이내)</td></tr><tr><td>2. 대출신청자격</td><td>본인 또는 제3자가 개인명의의 주택을 담보제공(후취포함)하고 대출을 받고자 하는 개인고객</td></tr><tr><td>3. 대출거래 제한 사항</td><td>1. 당행의 대출 심사기준과 고객 신용도 등에 따라 대출 여부 및 대출금액이 결정됩니다.\n2. 주택담보대출은 LTV 및 DTI 허용한도 내에서 운용할 수 있습니다.</td></tr><tr><td>4. 대출대상 주택</td><td>공부상 주택이고 실제 주거용으로 이용되는 주택으로 종류, 구조 및 면적은 제한 없음.\n단, 복합용도 건물인 경우 주거전용면적이 건물 전용면적의 1/2이상 이어야 함.</td></tr><tr><td>5. 대출한도</td><td>￭ 담보물건 소재지역, 주택담보대출 보유여부, 서민실수요자 여부에 따라 담보인정비율 최대 80% 적용가능\n- 대출한도: (담보물감정금액 X 담보인정비율) – 선순위채권 – 소액보증금 + 보증서 또는 보험금액\n- 최소 대출금액: 1백만원 이상</td></tr><tr><td>6. 상환조건 / 대출기간</td><td>￭ 원금균등, 원리금균등 분할상환: 10년 이상 40년 이내 (거치기간: 비거치식 또는1년)</td></tr><tr><td>7. 원리금 상환방법</td><td>□ 개별거래\n￭ 원금균등 분할상환방식: 매월 정해진 날짜에 주기적으로 원금을 균등하게 상환하고 대출잔액에 대하여 매월 후취\n￭ 원리금균등 분할상환방식: 매월 정해진 날짜에 주기적으로 원금과 이자를 균등하게 상환\n※ 휴일 대출원금 또는 이자 상환 가능</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    }
+  ],
+  "relations": []
+}

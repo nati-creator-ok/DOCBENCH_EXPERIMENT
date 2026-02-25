@@ -1,0 +1,262 @@
+{
+  "doc_id": "NAVIOS MARITIME HOLDINGS INC_page_001",
+  "page_info": {
+    "image_path": "NAVIOS MARITIME HOLDINGS INC_page_001.png",
+    "source_file": "NAVIOS MARITIME HOLDINGS INC.pdf",
+    "page_no": 1,
+    "width": 2479,
+    "height": 3508,
+    "attributes": {
+      "data_source": "pdf_native",
+      "language": "en",
+      "layout": "single_column",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "title",
+      "poly": [
+        55.13,
+        87.04,
+        356.87,
+        87.04,
+        356.87,
+        156.68,
+        55.13,
+        156.68
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "Table of Contents"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "header",
+      "poly": [
+        691.38,
+        195.54,
+        1794.79,
+        195.54,
+        1794.79,
+        352.67,
+        691.38,
+        352.67
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "NAVIOS MARITIME HOLDINGS INC. NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS (Expressed in thousands of U.S. dollars — except share data)"
+    },
+    {
+      "anno_id": 3,
+      "category_type": "table",
+      "poly": [
+        69.65,
+        370.13,
+        2391.7,
+        370.13,
+        2391.7,
+        1062.21,
+        69.65,
+        1062.21
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "December 31, 2019\nIncome Statement\nNavios\nPartners\nNavios\nAcquisition\nNavios\nEurope I\nNavios\nEurope II\nNavios\nContainers\nRevenue\n$219,379  $ 280,117  $ 36,822  $ 46,718  $141,532\nNet (loss)/ income before non-cash change in fair value of Junior Loan I and Junior Loan\nII\n$ (62,134)  $ (65,707)  $(18,575)  $(30,203)  $\n7,507\nNet (loss)/income\n$ (62,134)  $ (65,707)  $(18,575)  $(30,203)  $\n7,507\nDecember 31, 2018\nDecember 31, 2017\nIncome Statement\nNavios\nPartners\nNavios\nAcquisition\nNavios\nEurope I\nNavios\nEurope II\nNavios\nPartners\nNavios\nAcquisition\nNavios\nEurope I\nNavios\nEurope II\nNavios\nContainers\nRevenue\n$231,361  $ 187,946  $ 34,885  $ 49,870  $211,652  $ 227,288  $ 37,468  $38,633  $ 39,188\nNet (loss)/ income before non-cash change\nin fair value of Junior Loan I and Junior\nLoan II\n$ (13,081)  $ (82,233)  $(22,881)  $(12,899)  $ (15,090)  $ (75,153)  $(20,778)  $22,749  $\n2,638\nNet (loss)/income\n$ (13,081)  $ (82,233)  $ (3,197)  $(12,169)  $ (15,090)  $ (75,153)  $\n9,762  $ (9,086)  $\n2,638",
+      "html": "<table border=\"1\"><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>December 31, 2019</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td>Navios</td><td>Navios</td><td>Navios</td><td>Navios</td><td>Navios</td></tr><tr><td>Income Statement</td><td></td><td></td><td></td><td></td><td>Partners</td><td>Acquisition</td><td>Europe I</td><td>Europe II</td><td>Containers</td></tr><tr><td>Revenue</td><td></td><td></td><td></td><td></td><td>$219,379</td><td>$ 280,117</td><td>$ 36,822</td><td>$ 46,718</td><td>$141,532</td></tr><tr><td>Net (loss)/ income before</td><td>non-cash change in fair value</td><td>of Junior Loan</td><td>I and Junior</td><td>Loan</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>II</td><td></td><td></td><td></td><td></td><td>$ (62,134)</td><td>$ (65,707)</td><td>$(18,575)</td><td>$(30,203)</td><td>$ 7,507</td></tr><tr><td>Net (loss)/income</td><td></td><td></td><td></td><td></td><td>$ (62,134)</td><td>$ (65,707)</td><td>$(18,575)</td><td>$(30,203)</td><td>$ 7,507</td></tr><tr><td></td><td></td><td>December</td><td>31, 2018</td><td></td><td></td><td></td><td>December 31, 2017</td><td></td><td></td></tr><tr><td></td><td>Navios</td><td>Navios</td><td>Navios</td><td>Navios</td><td>Navios</td><td>Navios</td><td>Navios</td><td>Navios</td><td>Navios</td></tr><tr><td>Income Statement</td><td>Partners</td><td>Acquisition</td><td>Europe I</td><td>Europe II</td><td>Partners</td><td>Acquisition</td><td>Europe I</td><td>Europe II</td><td>Containers</td></tr><tr><td>Revenue</td><td>$231,361</td><td>$ 187,946</td><td>$ 34,885</td><td>$ 49,870</td><td>$211,652</td><td>$ 227,288</td><td>$ 37,468</td><td>$38,633</td><td>$ 39,188</td></tr><tr><td>Net (loss)/ income before</td><td>non-cash change</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>in fair value of Junior Loan</td><td>I and Junior</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Loan II</td><td>$ (13,081)</td><td>$ (82,233)</td><td>$(22,881)</td><td>$(12,899)</td><td>$ (15,090)</td><td>$ (75,153)</td><td>$(20,778)</td><td>$22,749</td><td>$ 2,638</td></tr><tr><td>Net (loss)/income</td><td>$ (13,081)</td><td>$ (82,233)</td><td>$ (3,197)</td><td>$(12,169)</td><td>$ (15,090)</td><td>$ (75,153)</td><td>$ 9,762</td><td>$ (9,086)</td><td>$ 2,638</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_en",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 4,
+      "category_type": "title",
+      "poly": [
+        90.79,
+        1085.95,
+        858.98,
+        1085.95,
+        858.98,
+        1145.31,
+        90.79,
+        1145.31
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "Available-for-sale securities (“AFS Securities”)"
+    },
+    {
+      "anno_id": 5,
+      "category_type": "text_block",
+      "poly": [
+        73.33,
+        1162.77,
+        2398.87,
+        1162.77,
+        2398.87,
+        1407.9,
+        73.33,
+        1407.9
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "During the year ended December 31, 2017, the Company received shares of Pan Ocean Co. Ltd (“STX”) as partial compensation for the claims filed under the Korean court for all unpaid amounts in respect of the employment of the Company’s vessels. The shares were recorded at fair value upon their issuance and subsequent changes in market value are recognized within accumulated other comprehensive income/(loss) or since January 1, 2018, when the Company adopted ASU 2016-01, “Financial Instruments – Overall (Subtopic 825-10) – Recognition and Measurement of Financial Assets and Financial Liabilities”, within consolidated statement of comprehensive (loss)/income. The unrealized holding gain was $2 as of December 31, 2017."
+    },
+    {
+      "anno_id": 6,
+      "category_type": "text_block",
+      "poly": [
+        176.33,
+        1417.52,
+        2351.65,
+        1417.52,
+        2351.65,
+        1490.15,
+        176.33,
+        1490.15
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "The shares received from STX were accounted for under the guidance for AFS Securities. The Company has no other types of AFS Securities."
+    },
+    {
+      "anno_id": 7,
+      "category_type": "text_block",
+      "poly": [
+        79.1,
+        1517.33,
+        2398.25,
+        1517.33,
+        2398.25,
+        1710.05,
+        79.1,
+        1710.05
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "As of December 31, 2019 and 2018, the carrying amount of the AFS Securities related to STX was $189 and $192, respectively and was recorded under “Other long-term assets” in the consolidated balance sheet. During the year ended December 31, 2019, the unrealized holding losses related to these AFS Securities included in “Other expense” was $3. During the year ended December 31, 2018, the unrealized holding losses related to these AFS Securities included in “Other expense” was $46."
+    },
+    {
+      "anno_id": 8,
+      "category_type": "title",
+      "poly": [
+        79.1,
+        1761.83,
+        1157.77,
+        1761.83,
+        1157.77,
+        1826.55,
+        79.1,
+        1826.55
+      ],
+      "order": 8,
+      "ignore": false,
+      "text": "NOTE 10: ACCRUED EXPENSES AND OTHER LIABILITIES"
+    },
+    {
+      "anno_id": 9,
+      "category_type": "text_block",
+      "poly": [
+        180.84,
+        1836.57,
+        1720.25,
+        1836.57,
+        1720.25,
+        1889.11,
+        180.84,
+        1889.11
+      ],
+      "order": 9,
+      "ignore": false,
+      "text": "Accrued expenses and other liabilities as of December 31, 2019 and 2018 consisted of the following:"
+    },
+    {
+      "anno_id": 10,
+      "category_type": "table",
+      "poly": [
+        325.37,
+        1926.56,
+        2127.77,
+        1926.56,
+        2127.77,
+        2478.83,
+        325.37,
+        2478.83
+      ],
+      "order": 10,
+      "ignore": false,
+      "text": "December 31,\n2019\nDecember 31,\n2018\nPayroll\n$\n6,701\n$\n15,264\nAccrued interest\n35,926\n40,903\nAccrued voyage expenses\n—\n3,643\nAccrued running costs\n—\n42,212\nProvision for estimated losses on vessels under time charter\n—\n1,604\nAudit fees and related services\n234\n292\nAccrued taxes\n8,002\n6,268\nProfessional fees\n317\n1,251\nOther accrued expenses\n—\n12,215\nTotal accrued expenses\n$\n51,180\n$\n123,652",
+      "html": "<table border=\"1\"><tr><td></td><td>December 31,</td><td>December 31,</td></tr><tr><td></td><td>2019</td><td>2018</td></tr><tr><td>Payroll</td><td>$ 6,701</td><td>$ 15,264</td></tr><tr><td>Accrued interest</td><td>35,926</td><td>40,903</td></tr><tr><td>Accrued voyage expenses</td><td>—</td><td>3,643</td></tr><tr><td>Accrued running costs</td><td>—</td><td>42,212</td></tr><tr><td>Provision for estimated losses on vessels under time charter</td><td>—</td><td>1,604</td></tr><tr><td>Audit fees and related services</td><td>234</td><td>292</td></tr><tr><td>Accrued taxes</td><td>8,002</td><td>6,268</td></tr><tr><td>Professional fees</td><td>317</td><td>1,251</td></tr><tr><td>Other accrued expenses</td><td>—</td><td>12,215</td></tr><tr><td>Total accrued expenses</td><td>$ 51,180</td><td>$ 123,652</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_en",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 11,
+      "category_type": "title",
+      "poly": [
+        87.46,
+        2523.76,
+        536.88,
+        2523.76,
+        536.88,
+        2571.65,
+        87.46,
+        2571.65
+      ],
+      "order": 11,
+      "ignore": false,
+      "text": "NOTE 11: BORROWINGS"
+    },
+    {
+      "anno_id": 12,
+      "category_type": "text_block",
+      "poly": [
+        92.09,
+        2590.75,
+        1234.06,
+        2590.75,
+        1234.06,
+        2646.0,
+        92.09,
+        2646.0
+      ],
+      "order": 12,
+      "ignore": false,
+      "text": "Borrowings as of December 31, 2019 and 2018 consisted of the following:"
+    },
+    {
+      "anno_id": 13,
+      "category_type": "page_number",
+      "poly": [
+        1197.61,
+        2675.18,
+        1285.5,
+        2675.18,
+        1285.5,
+        2715.91,
+        1197.61,
+        2715.91
+      ],
+      "order": 13,
+      "ignore": false,
+      "text": "F-42"
+    }
+  ],
+  "relations": []
+}

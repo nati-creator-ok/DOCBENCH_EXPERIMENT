@@ -1,0 +1,285 @@
+{
+  "doc_id": "골드(실버)바+매매대행+거래+약관_page_002",
+  "page_info": {
+    "image_path": "골드(실버)바+매매대행+거래+약관_page_002.png",
+    "source_file": "골드(실버)바+매매대행+거래+약관.pdf",
+    "page_no": 2,
+    "width": 2484,
+    "height": 3509,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "text_block",
+      "poly": [
+        375.0,
+        359.0,
+        2086.0,
+        359.0,
+        2086.0,
+        479.0,
+        375.0,
+        479.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "내용을 은행 전산단말기에 입력 및 실행 완료하여 골드(실버)바의 판매(매입)대행 가격이 산출되는 시점을 말합니다."
+    },
+    {
+      "anno_id": 2,
+      "category_type": "text_block",
+      "poly": [
+        329.0,
+        496.0,
+        1908.0,
+        496.0,
+        1908.0,
+        622.0,
+        329.0,
+        622.0
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "3. 제 1 호에서 \"국제금(은)가격\"이란 거래시점에 은행이 고시하는 1 트로이온스 당\n\n미달러화 표시가격을 말합니다."
+    },
+    {
+      "anno_id": 3,
+      "category_type": "text_block",
+      "poly": [
+        325.0,
+        639.0,
+        2173.0,
+        639.0,
+        2173.0,
+        766.0,
+        325.0,
+        766.0
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "4. 제 1 호에서 \"원달러환율\"이란 은행이 국내외 외환시장에서 실시간 거래되는 환율수준을 반영하여 산정·고시하는 시장연동 환율입니다."
+    },
+    {
+      "anno_id": 4,
+      "category_type": "title",
+      "poly": [
+        297.0,
+        785.0,
+        948.0,
+        785.0,
+        948.0,
+        841.0,
+        297.0,
+        841.0
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "②판매(매입)대행 가격결정 방법"
+    },
+    {
+      "anno_id": 5,
+      "category_type": "text_block",
+      "poly": [
+        331.0,
+        855.0,
+        2091.0,
+        855.0,
+        2091.0,
+        985.0,
+        331.0,
+        985.0
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "1. 은행과 고객 사이에 이루어지는 골드(실버)바 판매(매입)대행 가격은 중량에 따라 아래와 같이 결정됩니다."
+    },
+    {
+      "anno_id": 6,
+      "category_type": "text_block",
+      "poly": [
+        409.0,
+        998.0,
+        2206.0,
+        998.0,
+        2206.0,
+        1143.0,
+        409.0,
+        1143.0
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "골드(실버)바 판매대행 가격(원) = 기준가격 × 골드(실버)바 중량 × (1 + 판매마진율)\n\n골드(실버)바 매입대행 가격(원) = 기준가격 × 골드(실버)바 중량 × (1 - 매입마진율)"
+    },
+    {
+      "anno_id": 7,
+      "category_type": "text_block",
+      "poly": [
+        328.0,
+        1165.0,
+        1942.0,
+        1165.0,
+        1942.0,
+        1221.0,
+        328.0,
+        1221.0
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "2. \"판매(매입)마진율\"은 골드(실버)바 종류 및 중량에 따라 다음과 같이 적용됩니다."
+    },
+    {
+      "anno_id": 8,
+      "category_type": "table",
+      "poly": [
+        311.0,
+        1286.0,
+        2222.0,
+        1286.0,
+        2222.0,
+        2067.0,
+        311.0,
+        2067.0
+      ],
+      "order": 8,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"2\">구분</td><td style='text-align: center; word-wrap: break-word;'>1Kg</td><td style='text-align: center; word-wrap: break-word;'>500g</td><td style='text-align: center; word-wrap: break-word;'>375g</td><td style='text-align: center; word-wrap: break-word;'>100g</td><td style='text-align: center; word-wrap: break-word;'>37.5g</td><td style='text-align: center; word-wrap: break-word;'>10g</td><td style='text-align: center; word-wrap: break-word;'>3.75g</td></tr><tr><td rowspan=\"2\">골드바</td><td style='text-align: center; word-wrap: break-word;'>판매마진율 (고객매입시)</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>7%</td><td style='text-align: center; word-wrap: break-word;'>7%</td><td style='text-align: center; word-wrap: break-word;'>17%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>매입마진율 (고객매도시)</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>5%</td><td style='text-align: center; word-wrap: break-word;'>8%</td></tr><tr><td rowspan=\"2\">실버바</td><td style='text-align: center; word-wrap: break-word;'>판매마진율 (고객매입시)</td><td style='text-align: center; word-wrap: break-word;'>19%(쓰리엠) 18%(삼성)</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>매입마진율 (고객매도시)</td><td style='text-align: center; word-wrap: break-word;'>7%</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td><td style='text-align: center; word-wrap: break-word;'>-</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>구분</td><td></td><td>1Kg</td><td>500g</td><td>375g</td><td>100g</td><td>37.5g</td><td>10g</td><td>3.75g</td></tr><tr><td>골드바</td><td>판매마진율\n(고객매입시)</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>7%</td><td>7%</td><td></td></tr><tr><td></td><td>매입마진율\n(고객매도시)</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td>5%</td><td></td></tr><tr><td>실버바</td><td>판매마진율\n(고객매입시)</td><td>19%(쓰리엠)\n18%(삼성)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td></td></tr><tr><td></td><td>매입마진율\n(고객매도시)</td><td>7%</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td></td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 9,
+      "category_type": "page_footnote",
+      "poly": [
+        287.0,
+        2088.0,
+        1764.0,
+        2088.0,
+        1764.0,
+        2216.0,
+        287.0,
+        2216.0
+      ],
+      "order": 9,
+      "ignore": false,
+      "text": "3. 판매(매입)대행 가격은 은행이 정하는 기준에 따라 변경될 수 있습니다.\n\n③ 판매(매입)대행 가격에 추가되는 별도의 수수료는 없습니다."
+    },
+    {
+      "anno_id": 10,
+      "category_type": "title",
+      "poly": [
+        289.0,
+        2299.0,
+        798.0,
+        2299.0,
+        798.0,
+        2355.0,
+        289.0,
+        2355.0
+      ],
+      "order": 10,
+      "ignore": false,
+      "text": "제 6 조 (부가가치세 징수)"
+    },
+    {
+      "anno_id": 11,
+      "category_type": "text_block",
+      "poly": [
+        288.0,
+        2371.0,
+        2046.0,
+        2371.0,
+        2046.0,
+        2501.0,
+        288.0,
+        2501.0
+      ],
+      "order": 11,
+      "ignore": false,
+      "text": "①고객이 골드(실버)바를 매입할 때에는 제 5 조에 따라 결정된 판매대행 가격 (고객의 상품 매입가격)의 10%에 해당하는 금액을 은행에 부가가치세로 납부하여야 합니다."
+    },
+    {
+      "anno_id": 12,
+      "category_type": "text_block",
+      "poly": [
+        293.0,
+        2517.0,
+        641.0,
+        2517.0,
+        641.0,
+        2572.0,
+        293.0,
+        2572.0
+      ],
+      "order": 12,
+      "ignore": false,
+      "text": "②부가가치세산식"
+    },
+    {
+      "anno_id": 13,
+      "category_type": "title",
+      "poly": [
+        289.0,
+        2746.0,
+        881.0,
+        2746.0,
+        881.0,
+        2800.0,
+        289.0,
+        2800.0
+      ],
+      "order": 13,
+      "ignore": false,
+      "text": "제 7 조 (매매대금의 지급방법)"
+    },
+    {
+      "anno_id": 14,
+      "category_type": "text_block",
+      "poly": [
+        287.0,
+        2807.0,
+        2195.0,
+        2807.0,
+        2195.0,
+        3007.0,
+        287.0,
+        3007.0
+      ],
+      "order": 14,
+      "ignore": false,
+      "text": "① 고객이 은행을 통하여 골드(실버)바를 매입하는 경우, 고객은 제 5 조에 따라 정해진 판매대행\n\n가격에 해당하는 금액 및 제 6 조에 따라 정해진 부가가치세액을 매입시절에 은행에 지급하여야\n\n합니다."
+    },
+    {
+      "anno_id": 15,
+      "category_type": "text_block",
+      "poly": [
+        289.0,
+        3025.0,
+        2191.0,
+        3025.0,
+        2191.0,
+        3302.0,
+        289.0,
+        3302.0
+      ],
+      "order": 15,
+      "ignore": false,
+      "text": "② 고객이 은행을 통하여 골드(실버)바를 매도하는 경우, 은행은 매매계약 체결시점에 제 5 조에 따라 정해진 매입대행 가격에 해당하는 금액을 고객으로부터 골드(실버)바를 수령한 날로부터\n\n7영업일이내에고객이지정한예금계좌로입금합니다만약7영업일이내고객계좌에입금\n\n이어려운부득이한상황발생시은행은해당고객에게유선등으로별도안내합니다단"
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,160 @@
+{
+  "doc_id": "Only_One_기업통장_상품설명서(2022.12.01)_page_004",
+  "page_info": {
+    "image_path": "Only_One_기업통장_상품설명서(2022.12.01)_page_004.png",
+    "source_file": "Only_One_기업통장_상품설명서(2022.12.01).pdf",
+    "page_no": 4,
+    "width": 2481,
+    "height": 3508,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "page_number",
+      "poly": [
+        168.0,
+        166.0,
+        215.0,
+        166.0,
+        215.0,
+        227.0,
+        168.0,
+        227.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "3"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "title",
+      "poly": [
+        466.0,
+        164.0,
+        706.0,
+        164.0,
+        706.0,
+        232.0,
+        466.0,
+        232.0
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "유의 사항"
+    },
+    {
+      "anno_id": 3,
+      "category_type": "text_block",
+      "poly": [
+        2069.0,
+        112.0,
+        2327.0,
+        112.0,
+        2327.0,
+        374.0,
+        2069.0,
+        374.0
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_header_image_box_2069_112_2327_374.jpg\" alt=\"Image\" width=\"10%\" />\n\nwww.busanbank.co.kr\nBNK 早산은행\n\n</div>"
+    },
+    {
+      "anno_id": 4,
+      "category_type": "text_block",
+      "poly": [
+        140.0,
+        266.0,
+        2264.0,
+        266.0,
+        2264.0,
+        600.0,
+        140.0,
+        600.0
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "본 상품에 대한 문의사항 또는 민원 상담이 필요하시면 영업점, 부산은행\n\n고객센터(1588-6200) 또는 인터넷 홈페이지(www.busanbank.co.kr)를 통해\n\n문의 주시기 바랍니다. 또한 본 상품에 대하여 당 은행과 분쟁이 있는 경우에는\n\n금융소비자보호법에 따라 금융감독원 민원상담센터(국번없이 1332) 또는 e-금융민원센터\n\n(www.fcsc.kr)에 분쟁조정을 신청할 수 있습니다."
+    },
+    {
+      "anno_id": 5,
+      "category_type": "text_block",
+      "poly": [
+        147.0,
+        660.0,
+        1372.0,
+        660.0,
+        1372.0,
+        740.0,
+        147.0,
+        740.0
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\">※예금상품 설명을 위한 관련 용어 안내</div>"
+    },
+    {
+      "anno_id": 6,
+      "category_type": "table",
+      "poly": [
+        141.0,
+        733.0,
+        2339.0,
+        733.0,
+        2339.0,
+        1719.0,
+        141.0,
+        1719.0
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>용어</td><td style='text-align: center; word-wrap: break-word;'>내용</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>압 류</td><td style='text-align: center; word-wrap: break-word;'>▪ 채무자의 특정한 재산에 대하여 처분(매매, 양도 등)을 금지하게 하는 법원의 조치로서, 채권자가 채무자의 해당 재산을 금전화하여 채무변제에 충당하려는 목적으로 이용됩니다.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>가압류</td><td style='text-align: center; word-wrap: break-word;'>▪ 법원이 채권자를 위하여 나중에 강제 집행을 할 목적으로 채무자의 재산을 임시로 확보하는 행위입니다.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>질권설정</td><td style='text-align: center; word-wrap: break-word;'>▪ 채무자가 변제기일에 채무를 이행하지 않는 경우 설정자(담보물 소유자)가 제공한 담보물에 대하여 채권자가 직접 청구하여 우선적으로 변제 받을 수 있는 권리를 설정하는 것으로써 일반적으로 담보물이 동산 또는 권리 (예·적금, 채권 등)인 경우에 활용됩니다.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>출 연</td><td style='text-align: center; word-wrap: break-word;'>▪ 어떤 사람이나 단체가 자기의 의사에 따라 돈을 내거나 의무를 부담함으로써 재산상의 손실을 입고 남의 재산을 증가시키는 일을 말합니다.▪ 일반적으로 기부행위를 일컫는 말로 사용되나 법률적으로는 비영리재단법인에 재산을 무상으로 내는 행위를 뜻합니다.</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td></td><td>용 어</td><td></td><td></td><td>내 용</td><td></td></tr><tr><td>압 류</td><td></td><td></td><td></td><td>▣ 채무자의 특정한 재산에 대하여 처분(매매, 양도 등)을 금지하게 하는 법원의</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>조치로서, 채권자가 채무자의 해당 재산을 금전화하여 채무변제에 충당하려는</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>목적으로 이용됩니다.</td><td></td></tr><tr><td>가압류</td><td></td><td></td><td>▣ 법원이 채권자를 위하여 나중에 강제 집행을 할 목적으로 채무자의 재산을\n임시로 확보하는 행위입니다.</td><td></td><td></td></tr><tr><td>질권설정</td><td></td><td></td><td></td><td>▣ 채무자가 변제기일에 채무를 이행하지 않는 경우 설정자(담보물 소유자)가</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>제공한 담보물에 대하여 채권자가 직접 청구하여 우선적으로 변제 받을 수</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>있는 권리를 설정하는 것으로써 일반적으로 담보물이 동산 또는 권리</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>(예·적금, 채권 등)인 경우에 활용됩니다.</td><td></td></tr><tr><td>출 연</td><td></td><td></td><td></td><td>▣ 어떤 사람이나 단체가 자기의 의사에 따라 돈을 내거나 의무를 부담함으로써</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>재산상의 손실을 입고 남의 재산을 증가시키는 일을 말합니다.</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>▣ 일반적으로 기부행위를 일컫는 말로 사용되나 법률적으로는 비영리재단법인에</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td>재산을 무상으로 내는 행위를 뜻합니다.</td><td></td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 7,
+      "category_type": "table",
+      "poly": [
+        150.0,
+        1780.0,
+        2329.0,
+        1780.0,
+        2329.0,
+        2362.0,
+        150.0,
+        2362.0
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan=\"3\">문의사항 및 민원상담</td><td style='text-align: center; word-wrap: break-word;'>영업점</td><td style='text-align: center; word-wrap: break-word;'>당행 홈페이지 ‘영업점 찾기’ 참조</td><td rowspan=\"6\">BNK 부산은행</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>고객센터</td><td style='text-align: center; word-wrap: break-word;'>1544-6200/1588-6200</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>인터넷 홈페이지</td><td style='text-align: center; word-wrap: break-word;'>www.busanbank.co.kr</td></tr><tr><td rowspan=\"2\">분쟁조정</td><td style='text-align: center; word-wrap: break-word;'>금융감독원</td><td style='text-align: center; word-wrap: break-word;'>국번없이 1332</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>e-금융민원센터</td><td style='text-align: center; word-wrap: break-word;'>www.fcsc.kr</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>상품 개발부서</td><td style='text-align: center; word-wrap: break-word;'>마케팅추진부</td><td style='text-align: center; word-wrap: break-word;'>051-620-3308</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>문의사항\n및\n민원상담</td><td>영업점</td><td>당행 홈페이지 ‘영업점 찾기’ 참조</td><td></td></tr><tr><td></td><td>고객센터</td><td>1544-6200/1588-6200</td><td></td></tr><tr><td></td><td>인터넷 홈페이지</td><td>www.busanbank.co.kr</td><td></td></tr><tr><td>분쟁조정</td><td>금융감독원</td><td>국번없이 1332</td><td></td></tr><tr><td></td><td>e-금융민원센터</td><td>www.fcsc.kr</td><td></td></tr><tr><td>상품 개발부서</td><td>마케팅추진부</td><td>051-620-3308</td><td></td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    }
+  ],
+  "relations": []
+}

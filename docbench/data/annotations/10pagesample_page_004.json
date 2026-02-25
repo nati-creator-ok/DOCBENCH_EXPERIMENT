@@ -1,0 +1,1237 @@
+{
+  "doc_id": "10pagesample_page_004",
+  "page_info": {
+    "image_path": "10pagesample_page_004.png",
+    "source_file": "10pagesample.pdf",
+    "page_no": 4,
+    "width": 2475,
+    "height": 3275,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "text_block",
+      "poly": [
+        22.0,
+        3.0,
+        449.0,
+        3.0,
+        449.0,
+        44.0,
+        22.0,
+        44.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "이곳을천천히개봉하여주십시오"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "header",
+      "poly": [
+        2237.0,
+        63.0,
+        2442.0,
+        63.0,
+        2442.0,
+        110.0,
+        2237.0,
+        110.0
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "SEULM SOUL"
+    },
+    {
+      "anno_id": 3,
+      "category_type": "text_block",
+      "poly": [
+        41.0,
+        289.0,
+        325.0,
+        289.0,
+        325.0,
+        339.0,
+        41.0,
+        339.0
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "혼잡통행료관리소"
+    },
+    {
+      "anno_id": 4,
+      "category_type": "header",
+      "poly": [
+        748.0,
+        54.0,
+        2223.0,
+        54.0,
+        2223.0,
+        123.0,
+        748.0,
+        123.0
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "시민 여러분의 값진 납부금, 시민을 위해 꼭 필요한 곳에 사용하겠습니다."
+    },
+    {
+      "anno_id": 5,
+      "category_type": "text_block",
+      "poly": [
+        1863.0,
+        239.0,
+        2117.0,
+        239.0,
+        2117.0,
+        293.0,
+        1863.0,
+        293.0
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "서울중앙우체국"
+    },
+    {
+      "anno_id": 6,
+      "category_type": "figure",
+      "poly": [
+        1845.0,
+        133.0,
+        2149.0,
+        133.0,
+        2149.0,
+        475.0,
+        1845.0,
+        475.0
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_seal_box_1845_133_2149_475.jpg\" alt=\"Image\" width=\"12%\" />\n\n서울중앙우체국\n3 요금후납\n\n</div>"
+    },
+    {
+      "anno_id": 7,
+      "category_type": "text_block",
+      "poly": [
+        2149.0,
+        348.0,
+        2420.0,
+        348.0,
+        2420.0,
+        498.0,
+        2149.0,
+        498.0
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_header_image_box_2149_348_2420_498.jpg\" alt=\"Image\" width=\"10%\" />\n\n120 서울특별시 다산콜재단 서울시 관련 문의\n\n</div>"
+    },
+    {
+      "anno_id": 8,
+      "category_type": "title",
+      "poly": [
+        1062.0,
+        587.0,
+        1924.0,
+        587.0,
+        1924.0,
+        754.0,
+        1062.0,
+        754.0
+      ],
+      "order": 8,
+      "ignore": false,
+      "text": "부산광역시 부산진구 새싹로 1 9층(부전동, 부산은행 부전동지점)"
+    },
+    {
+      "anno_id": 9,
+      "category_type": "text_block",
+      "poly": [
+        1428.0,
+        793.0,
+        1920.0,
+        793.0,
+        1920.0,
+        869.0,
+        1428.0,
+        869.0
+      ],
+      "order": 9,
+      "ignore": false,
+      "text": "비엔케이캐피탈(주)"
+    },
+    {
+      "anno_id": 10,
+      "category_type": "text_block",
+      "poly": [
+        1780.0,
+        914.0,
+        1970.0,
+        914.0,
+        1970.0,
+        981.0,
+        1780.0,
+        981.0
+      ],
+      "order": 10,
+      "ignore": false,
+      "text": "47256"
+    },
+    {
+      "anno_id": 11,
+      "category_type": "title",
+      "poly": [
+        27.0,
+        1104.0,
+        607.0,
+        1104.0,
+        607.0,
+        1199.0,
+        27.0,
+        1199.0
+      ],
+      "order": 11,
+      "ignore": false,
+      "text": "서울특별시 미납안내 및 과태료 납부고지서 영 수 증 겸 영수증"
+    },
+    {
+      "anno_id": 12,
+      "category_type": "text_block",
+      "poly": [
+        47.0,
+        1461.0,
+        399.0,
+        1461.0,
+        399.0,
+        1512.0,
+        47.0,
+        1512.0
+      ],
+      "order": 12,
+      "ignore": false,
+      "text": "기관번호 세목"
+    },
+    {
+      "anno_id": 13,
+      "category_type": "text_block",
+      "poly": [
+        50.0,
+        1525.0,
+        561.0,
+        1525.0,
+        561.0,
+        1605.0,
+        50.0,
+        1605.0
+      ],
+      "order": 13,
+      "ignore": false,
+      "text": "0000473 32227213\n\n납부년월기 부과번호"
+    },
+    {
+      "anno_id": 14,
+      "category_type": "text_block",
+      "poly": [
+        112.0,
+        1615.0,
+        539.0,
+        1615.0,
+        539.0,
+        1666.0,
+        112.0,
+        1666.0
+      ],
+      "order": 14,
+      "ignore": false,
+      "text": "2025091 0663137"
+    },
+    {
+      "anno_id": 15,
+      "category_type": "text_block",
+      "poly": [
+        67.0,
+        1670.0,
+        592.0,
+        1670.0,
+        592.0,
+        1774.0,
+        67.0,
+        1774.0
+      ],
+      "order": 15,
+      "ignore": false,
+      "text": "납부기한 2025/10/02\n\n납부금액 2,000"
+    },
+    {
+      "anno_id": 16,
+      "category_type": "text_block",
+      "poly": [
+        63.0,
+        1797.0,
+        561.0,
+        1797.0,
+        561.0,
+        1859.0,
+        63.0,
+        1859.0
+      ],
+      "order": 16,
+      "ignore": false,
+      "text": "*납부기한 이후 수납불가"
+    },
+    {
+      "anno_id": 17,
+      "category_type": "text_block",
+      "poly": [
+        62.0,
+        1875.0,
+        445.0,
+        1875.0,
+        445.0,
+        1978.0,
+        62.0,
+        1978.0
+      ],
+      "order": 17,
+      "ignore": false,
+      "text": "*납부기한 경과 시\n\n과태료 발생(5배)"
+    },
+    {
+      "anno_id": 18,
+      "category_type": "figure",
+      "poly": [
+        504.0,
+        2009.0,
+        610.0,
+        2009.0,
+        610.0,
+        2121.0,
+        504.0,
+        2121.0
+      ],
+      "order": 18,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_504_2009_610_2121.jpg\" alt=\"Image\" width=\"4%\" />\n\n수납인\n\n</div>"
+    },
+    {
+      "anno_id": 19,
+      "category_type": "title",
+      "poly": [
+        28.0,
+        2087.0,
+        214.0,
+        2087.0,
+        214.0,
+        2137.0,
+        28.0,
+        2137.0
+      ],
+      "order": 19,
+      "ignore": false,
+      "text": "서울특별시"
+    },
+    {
+      "anno_id": 20,
+      "category_type": "title",
+      "poly": [
+        25.0,
+        2212.0,
+        607.0,
+        2212.0,
+        607.0,
+        2307.0,
+        25.0,
+        2307.0
+      ],
+      "order": 20,
+      "ignore": false,
+      "text": "서울특별시 미납안내 및 과태료 수납 은행 수납의뢰서(수시분) 확인용"
+    },
+    {
+      "anno_id": 21,
+      "category_type": "text_block",
+      "poly": [
+        39.0,
+        2347.0,
+        604.0,
+        2347.0,
+        604.0,
+        2413.0,
+        39.0,
+        2413.0
+      ],
+      "order": 21,
+      "ignore": false,
+      "text": "납부자 비엔케이캐피탈(주)"
+    },
+    {
+      "anno_id": 22,
+      "category_type": "text_block",
+      "poly": [
+        52.0,
+        2464.0,
+        600.0,
+        2464.0,
+        600.0,
+        2560.0,
+        52.0,
+        2560.0
+      ],
+      "order": 22,
+      "ignore": false,
+      "text": "납세\n\n0000473322272132\n\n0250910663137"
+    },
+    {
+      "anno_id": 23,
+      "category_type": "text_block",
+      "poly": [
+        45.0,
+        2569.0,
+        395.0,
+        2569.0,
+        395.0,
+        2619.0,
+        45.0,
+        2619.0
+      ],
+      "order": 23,
+      "ignore": false,
+      "text": "기관번호 세목"
+    },
+    {
+      "anno_id": 24,
+      "category_type": "text_block",
+      "poly": [
+        320.0,
+        2624.0,
+        554.0,
+        2624.0,
+        554.0,
+        2710.0,
+        320.0,
+        2710.0
+      ],
+      "order": 24,
+      "ignore": false,
+      "text": "32227213\n\n부과번호"
+    },
+    {
+      "anno_id": 25,
+      "category_type": "text_block",
+      "poly": [
+        64.0,
+        2775.0,
+        596.0,
+        2775.0,
+        596.0,
+        2879.0,
+        64.0,
+        2879.0
+      ],
+      "order": 25,
+      "ignore": false,
+      "text": "납부기한 2025/10/02\n\n납부금액 2,000"
+    },
+    {
+      "anno_id": 26,
+      "category_type": "text_block",
+      "poly": [
+        57.0,
+        2890.0,
+        560.0,
+        2890.0,
+        560.0,
+        2951.0,
+        57.0,
+        2951.0
+      ],
+      "order": 26,
+      "ignore": false,
+      "text": "*납부기한 이후 수납불가"
+    },
+    {
+      "anno_id": 27,
+      "category_type": "text_block",
+      "poly": [
+        56.0,
+        2963.0,
+        440.0,
+        2963.0,
+        440.0,
+        3069.0,
+        56.0,
+        3069.0
+      ],
+      "order": 27,
+      "ignore": false,
+      "text": "*납부기한 경과 시\n\n과태료 발생(5배)"
+    },
+    {
+      "anno_id": 28,
+      "category_type": "text_block",
+      "poly": [
+        22.0,
+        3159.0,
+        208.0,
+        3159.0,
+        208.0,
+        3212.0,
+        22.0,
+        3212.0
+      ],
+      "order": 28,
+      "ignore": false,
+      "text": "서울특별시"
+    },
+    {
+      "anno_id": 29,
+      "category_type": "title",
+      "poly": [
+        709.0,
+        1135.0,
+        1123.0,
+        1135.0,
+        1123.0,
+        1192.0,
+        709.0,
+        1192.0
+      ],
+      "order": 29,
+      "ignore": false,
+      "text": "혼잡통행료 미납안내서"
+    },
+    {
+      "anno_id": 30,
+      "category_type": "table",
+      "poly": [
+        680.0,
+        1205.0,
+        1315.0,
+        1205.0,
+        1315.0,
+        2160.0,
+        680.0,
+        2160.0
+      ],
+      "order": 30,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>차량번호</td><td style='text-align: center; word-wrap: break-word;'>122머2429</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>위반일시</td><td style='text-align: center; word-wrap: break-word;'>2025/9/16 12:57</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>위반내용</td><td style='text-align: center; word-wrap: break-word;'>혼잡통행료 미납</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>납부안내</td><td style='text-align: center; word-wrap: break-word;'>※ [렌터카인 경우] 통행료 단계에서는 임차인 변경이 불가하므로, 임차인에게 직접 통행료를 안내해 주시기 바랍니다.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>단속구분</td><td style='text-align: center; word-wrap: break-word;'>혼잡통행료미납</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>납부금액</td><td style='text-align: center; word-wrap: break-word;'>2,000</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>관련법규</td><td style='text-align: center; word-wrap: break-word;'>서울특별시 혼잡통행료 징수조례 제11조 질서위반행위규제법 제16조</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>차량번호</td><td>122머2429</td></tr><tr><td>위반일시</td><td>2025/9/16 12:57</td></tr><tr><td>위반내용</td><td>혼잡통행료미납</td></tr><tr><td></td><td>※[렌터카인 경우]</td></tr><tr><td></td><td>통행료 단계에서는 임차</td></tr><tr><td></td><td>인변경이 불가하므로</td></tr><tr><td>납부안내</td><td>임차인에게 직접통행료</td></tr><tr><td></td><td>를 안내해 주시기 바랍</td></tr><tr><td></td><td>니다.</td></tr><tr><td>단속구분</td><td>혼잡통행료미납</td></tr><tr><td>납부금액</td><td>2,000</td></tr><tr><td></td><td>서울특별시 혼잡통행료</td></tr><tr><td>관련법규</td><td>징수조례 제11조</td></tr><tr><td></td><td>질서위반행위규제법 제</td></tr><tr><td></td><td>16조</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 31,
+      "category_type": "title",
+      "poly": [
+        1363.0,
+        1112.0,
+        1680.0,
+        1112.0,
+        1680.0,
+        1176.0,
+        1363.0,
+        1176.0
+      ],
+      "order": 31,
+      "ignore": false,
+      "text": "122 머2429"
+    },
+    {
+      "anno_id": 32,
+      "category_type": "figure",
+      "poly": [
+        1360.36,
+        1190.16,
+        2427.36,
+        1190.16,
+        2427.36,
+        1954.16,
+        1360.36,
+        1954.16
+      ],
+      "order": 32,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1354_1181_2421_1945.jpg\" alt=\"Image\" width=\"43%\" />\n\n122미 2429\n\n</div>"
+    },
+    {
+      "anno_id": 33,
+      "category_type": "title",
+      "poly": [
+        682.0,
+        2219.0,
+        1926.0,
+        2219.0,
+        1926.0,
+        2278.0,
+        682.0,
+        2278.0
+      ],
+      "order": 33,
+      "ignore": false,
+      "text": "날부방법 안내 23시 30분까지 납부 가능(은행별 납부마감시간 다를 수 있음)"
+    },
+    {
+      "anno_id": 34,
+      "category_type": "title",
+      "poly": [
+        707.0,
+        2314.0,
+        1661.0,
+        2314.0,
+        1661.0,
+        2372.0,
+        707.0,
+        2372.0
+      ],
+      "order": 34,
+      "ignore": false,
+      "text": "답세번호00004733222721320250910663137"
+    },
+    {
+      "anno_id": 35,
+      "category_type": "title",
+      "poly": [
+        680.0,
+        2385.0,
+        863.0,
+        2385.0,
+        863.0,
+        2436.0,
+        680.0,
+        2436.0
+      ],
+      "order": 35,
+      "ignore": false,
+      "text": "온라인 납부"
+    },
+    {
+      "anno_id": 36,
+      "category_type": "text_block",
+      "poly": [
+        897.0,
+        2457.0,
+        1406.0,
+        2457.0,
+        1406.0,
+        2503.0,
+        897.0,
+        2503.0
+      ],
+      "order": 36,
+      "ignore": false,
+      "text": "▪ 접속주소 : https://etax.seoul.go.kr"
+    },
+    {
+      "anno_id": 37,
+      "category_type": "text_block",
+      "poly": [
+        711.0,
+        2520.0,
+        833.0,
+        2520.0,
+        833.0,
+        2624.0,
+        711.0,
+        2624.0
+      ],
+      "order": 37,
+      "ignore": false,
+      "text": "이택스\n\n(ETAX)\n\n이용시간 : 07:00 ~ 23:30"
+    },
+    {
+      "anno_id": 38,
+      "category_type": "text_block",
+      "poly": [
+        898.0,
+        2503.0,
+        1295.0,
+        2503.0,
+        1295.0,
+        2546.0,
+        898.0,
+        2546.0
+      ],
+      "order": 38,
+      "ignore": false,
+      "text": "■이용시간: 07:00 ~ 23:30"
+    },
+    {
+      "anno_id": 39,
+      "category_type": "text_block",
+      "poly": [
+        895.0,
+        2546.0,
+        1606.0,
+        2546.0,
+        1606.0,
+        2687.0,
+        895.0,
+        2687.0
+      ],
+      "order": 39,
+      "ignore": false,
+      "text": "이용방법 : 서울시 etax(서울시 지방세 납부시스템)\n\n접속 후 바로납부/조회납부 납세번호입력 후 납부\n\n※ 공인인증서 필요, 신용카드납부가능"
+    },
+    {
+      "anno_id": 40,
+      "category_type": "text_block",
+      "poly": [
+        898.0,
+        2704.0,
+        1440.0,
+        2704.0,
+        1440.0,
+        2753.0,
+        898.0,
+        2753.0
+      ],
+      "order": 40,
+      "ignore": false,
+      "text": "▪ 접속주소 : https://oksign.seoul.go.kr"
+    },
+    {
+      "anno_id": 41,
+      "category_type": "text_block",
+      "poly": [
+        695.0,
+        2771.0,
+        848.0,
+        2771.0,
+        848.0,
+        2880.0,
+        695.0,
+        2880.0
+      ],
+      "order": 41,
+      "ignore": false,
+      "text": "바로녹색\n\n결제조회\n\n이용시간 : 07:00 ~ 23:30"
+    },
+    {
+      "anno_id": 42,
+      "category_type": "text_block",
+      "poly": [
+        901.0,
+        2753.0,
+        1296.0,
+        2753.0,
+        1296.0,
+        2797.0,
+        901.0,
+        2797.0
+      ],
+      "order": 42,
+      "ignore": false,
+      "text": "■접속주소: https://oksign.s\n■이용시간: 07:00 ~ 23:30"
+    },
+    {
+      "anno_id": 43,
+      "category_type": "text_block",
+      "poly": [
+        897.0,
+        2800.0,
+        1514.0,
+        2800.0,
+        1514.0,
+        2938.0,
+        897.0,
+        2938.0
+      ],
+      "order": 43,
+      "ignore": false,
+      "text": "이용방법:바로녹색결제접속후미납또는과태료조회후등록된카드로납부가능비회원은사전등록가입후결제가능"
+    },
+    {
+      "anno_id": 44,
+      "category_type": "text_block",
+      "poly": [
+        696.0,
+        2981.0,
+        1636.0,
+        2981.0,
+        1636.0,
+        3100.0,
+        696.0,
+        3100.0
+      ],
+      "order": 44,
+      "ignore": false,
+      "text": "“서울특별시 바로녹색결제 (사전등록결제) 서비스에 가입하시면 신속하고 편리하게 남산터널 이용이 가능 합니다”"
+    },
+    {
+      "anno_id": 45,
+      "category_type": "title",
+      "poly": [
+        1697.0,
+        2310.0,
+        2021.0,
+        2310.0,
+        2021.0,
+        2362.0,
+        1697.0,
+        2362.0
+      ],
+      "order": 45,
+      "ignore": false,
+      "text": "은행 전용계좌 납부"
+    },
+    {
+      "anno_id": 46,
+      "category_type": "figure",
+      "poly": [
+        1701.0,
+        2384.0,
+        1760.0,
+        2384.0,
+        1760.0,
+        2441.0,
+        1701.0,
+        2441.0
+      ],
+      "order": 46,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1701_2384_1760_2441.jpg\" alt=\"Image\" width=\"2%\" />\n\nO\n\n</div>"
+    },
+    {
+      "anno_id": 47,
+      "category_type": "text_block",
+      "poly": [
+        1765.0,
+        2388.0,
+        2344.0,
+        2388.0,
+        2344.0,
+        2450.0,
+        1765.0,
+        2450.0
+      ],
+      "order": 47,
+      "ignore": false,
+      "text": "우리 539-072739-65-254"
+    },
+    {
+      "anno_id": 48,
+      "category_type": "figure",
+      "poly": [
+        1711.0,
+        2456.0,
+        1760.0,
+        2456.0,
+        1760.0,
+        2508.0,
+        1711.0,
+        2508.0
+      ],
+      "order": 48,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1711_2456_1760_2508.jpg\" alt=\"Image\" width=\"1%\" />\n\nS\n\n</div>"
+    },
+    {
+      "anno_id": 49,
+      "category_type": "text_block",
+      "poly": [
+        1762.0,
+        2456.0,
+        2341.0,
+        2456.0,
+        2341.0,
+        2519.0,
+        1762.0,
+        2519.0
+      ],
+      "order": 49,
+      "ignore": false,
+      "text": "신 한 562-059-39072736"
+    },
+    {
+      "anno_id": 50,
+      "category_type": "figure",
+      "poly": [
+        1711.0,
+        2524.0,
+        1761.0,
+        2524.0,
+        1761.0,
+        2576.0,
+        1711.0,
+        2576.0
+      ],
+      "order": 50,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1711_2524_1761_2576.jpg\" alt=\"Image\" width=\"2%\" />\n\n寸\n\n</div>"
+    },
+    {
+      "anno_id": 51,
+      "category_type": "text_block",
+      "poly": [
+        1762.0,
+        2525.0,
+        2329.0,
+        2525.0,
+        2329.0,
+        2586.0,
+        1762.0,
+        2586.0
+      ],
+      "order": 51,
+      "ignore": false,
+      "text": "KEB하나 132-839072-73937"
+    },
+    {
+      "anno_id": 52,
+      "category_type": "text_block",
+      "poly": [
+        1829.0,
+        2591.0,
+        2321.0,
+        2591.0,
+        2321.0,
+        2639.0,
+        1829.0,
+        2639.0
+      ],
+      "order": 52,
+      "ignore": false,
+      "text": "※ 납기 후 가상계좌 수납 불가"
+    },
+    {
+      "anno_id": 53,
+      "category_type": "text_block",
+      "poly": [
+        1738.0,
+        2637.0,
+        2404.0,
+        2637.0,
+        2404.0,
+        2732.0,
+        1738.0,
+        2732.0
+      ],
+      "order": 53,
+      "ignore": false,
+      "text": "위 전용계좌로 인터넷뱅킹,은행 등 납부 가능\n\n(타행이체시 수수료 본인 부담)"
+    },
+    {
+      "anno_id": 54,
+      "category_type": "text_block",
+      "poly": [
+        1780.0,
+        2750.0,
+        2435.0,
+        2750.0,
+        2435.0,
+        2813.0,
+        1780.0,
+        2813.0
+      ],
+      "order": 54,
+      "ignore": false,
+      "text": "바로녹색결제(사전등록결제)가입 방법"
+    },
+    {
+      "anno_id": 55,
+      "category_type": "text_block",
+      "poly": [
+        1765.0,
+        2841.0,
+        2147.0,
+        2841.0,
+        2147.0,
+        2897.0,
+        1765.0,
+        2897.0
+      ],
+      "order": 55,
+      "ignore": false,
+      "text": "1. http://oksign.go.kr"
+    },
+    {
+      "anno_id": 56,
+      "category_type": "figure",
+      "poly": [
+        1682.0,
+        2727.0,
+        2461.0,
+        2727.0,
+        2461.0,
+        3231.0,
+        1682.0,
+        3231.0
+      ],
+      "order": 56,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1682_2727_2461_3231.jpg\" alt=\"Image\" width=\"31%\" />\n\n바로녹색결제(사전등록결제) 가입 방법\n1. http://oksign.go.kr\n2.\n\n</div>"
+    },
+    {
+      "anno_id": 57,
+      "category_type": "text_block",
+      "poly": [
+        779.58,
+        180.44,
+        964.65,
+        180.44,
+        964.65,
+        233.64,
+        779.58,
+        233.64
+      ],
+      "order": 57,
+      "ignore": false,
+      "text": "환부불요"
+    },
+    {
+      "anno_id": 58,
+      "category_type": "text_block",
+      "poly": [
+        1004.61,
+        268.1,
+        1142.25,
+        268.1,
+        1142.25,
+        372.88,
+        1004.61,
+        372.88
+      ],
+      "order": 58,
+      "ignore": false,
+      "text": "담당자 문의처"
+    },
+    {
+      "anno_id": 59,
+      "category_type": "text_block",
+      "poly": [
+        1180.26,
+        317.41,
+        1881.84,
+        317.41,
+        1881.84,
+        381.09,
+        1180.26,
+        381.09
+      ],
+      "order": 59,
+      "ignore": false,
+      "text": "TEL: 1666-6439 FAX: (02)756-1398"
+    },
+    {
+      "anno_id": 60,
+      "category_type": "text_block",
+      "poly": [
+        101.33,
+        88.53,
+        346.66,
+        88.53,
+        346.66,
+        165.33,
+        101.33,
+        165.33
+      ],
+      "order": 60,
+      "ignore": false,
+      "text": "서올특별시"
+    },
+    {
+      "anno_id": 61,
+      "category_type": "text_block",
+      "poly": [
+        35.44,
+        169.63,
+        294.32,
+        169.63,
+        294.32,
+        231.02,
+        35.44,
+        231.02
+      ],
+      "order": 61,
+      "ignore": false,
+      "text": "서올특별시"
+    },
+    {
+      "anno_id": 62,
+      "category_type": "text_block",
+      "poly": [
+        35.44,
+        235.45,
+        490.53,
+        235.45,
+        490.53,
+        286.09,
+        35.44,
+        286.09
+      ],
+      "order": 62,
+      "ignore": false,
+      "text": "서올특별시 중구 소공로3길 29-5"
+    },
+    {
+      "anno_id": 63,
+      "category_type": "figure",
+      "poly": [
+        41.77,
+        353.18,
+        274.06,
+        353.18,
+        274.06,
+        407.61,
+        41.77,
+        407.61
+      ],
+      "order": 63,
+      "ignore": false,
+      "text": "04633"
+    },
+    {
+      "anno_id": 64,
+      "category_type": "text_block",
+      "poly": [
+        368.37,
+        51.27,
+        598.76,
+        51.27,
+        598.76,
+        187.98,
+        368.37,
+        187.98
+      ],
+      "order": 64,
+      "ignore": false,
+      "text": "서울시설공단"
+    },
+    {
+      "anno_id": 65,
+      "category_type": "text_block",
+      "poly": [
+        1896.55,
+        1530.06,
+        2121.93,
+        1530.06,
+        2121.93,
+        1574.04,
+        1896.55,
+        1574.04
+      ],
+      "order": 65,
+      "ignore": false,
+      "text": "122머2429"
+    },
+    {
+      "anno_id": 66,
+      "category_type": "text_block",
+      "poly": [
+        1330.33,
+        2028.48,
+        1955.18,
+        2028.48,
+        1955.18,
+        2096.28,
+        1330.33,
+        2096.28
+      ],
+      "order": 66,
+      "ignore": false,
+      "text": "위반장소\n남산1호터널제4차로"
+    },
+    {
+      "anno_id": 67,
+      "category_type": "text_block",
+      "poly": [
+        176.24,
+        1353.52,
+        604.57,
+        1353.52,
+        604.57,
+        1398.52,
+        176.24,
+        1398.52
+      ],
+      "order": 67,
+      "ignore": false,
+      "text": "0000473322272132"
+    },
+    {
+      "anno_id": 68,
+      "category_type": "text_block",
+      "poly": [
+        184.57,
+        1391.85,
+        529.57,
+        1391.85,
+        529.57,
+        1431.85,
+        184.57,
+        1431.85
+      ],
+      "order": 68,
+      "ignore": false,
+      "text": "0250910663137"
+    },
+    {
+      "anno_id": 69,
+      "category_type": "text_block",
+      "poly": [
+        187.91,
+        1230.19,
+        609.57,
+        1230.19,
+        609.57,
+        1306.85,
+        187.91,
+        1306.85
+      ],
+      "order": 69,
+      "ignore": false,
+      "text": "비엔케이캐피탈(주)"
+    },
+    {
+      "anno_id": 70,
+      "category_type": "text_block",
+      "poly": [
+        41.24,
+        1250.19,
+        157.91,
+        1250.19,
+        157.91,
+        1311.85,
+        41.24,
+        1311.85
+      ],
+      "order": 70,
+      "ignore": false,
+      "text": "납부자"
+    },
+    {
+      "anno_id": 71,
+      "category_type": "text_block",
+      "poly": [
+        61.24,
+        1353.52,
+        136.24,
+        1353.52,
+        136.24,
+        1436.85,
+        61.24,
+        1436.85
+      ],
+      "order": 71,
+      "ignore": false,
+      "text": "납세\n번호"
+    }
+  ],
+  "relations": []
+}

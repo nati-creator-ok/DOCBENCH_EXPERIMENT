@@ -1,0 +1,47 @@
+{
+  "doc_id": "(2023.06.12)BNK금리상한모기지론_page_002",
+  "page_info": {
+    "image_path": "(2023.06.12)BNK금리상한모기지론_page_002.png",
+    "source_file": "(2023.06.12)BNK금리상한모기지론.pdf",
+    "page_no": 2,
+    "width": 3508,
+    "height": 2481,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "table",
+      "poly": [
+        161.0,
+        304.0,
+        3332.0,
+        304.0,
+        3332.0,
+        2164.0,
+        161.0,
+        2164.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan=\"8\">8. 대출금리</td><td colspan=\"2\">※대출금리는 기본금리와 가감금리에 의해 결정되며, 대 고객 적용금리는 신용도, 거래실적 등에 따라 자동 적용되 므로, 대출신청 영업점으로 상담 하셔야 확인하실 수 있습니다.</td></tr><tr><td rowspan=\"2\">기준금리</td><td style='text-align: center; word-wrap: break-word;'>변동 신잔액기준 COFIX: 3.09% (2023.06.12현재)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>※ 신잔액기준 COFIX: 전국은행연합회에서 매월 고시하는 신잔액기준 자금조달비져수를 기초로 은행에서 고시하는 금리</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>기본금리</td><td style='text-align: center; word-wrap: break-word;'>신잔액기준 COFIX + 2.18%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>가산금리</td><td style='text-align: center; word-wrap: break-word;'>- 주택금융신용보증기금출연료 납부대상 0.01% - 아파트외 (단독주택,다세대주택,도시형생활주택 등) 0.20% - 금리상한 프리미엄(필수) 0.20%</td></tr><tr><td rowspan=\"2\">우대금리 (최대 1.30%)</td><td style='text-align: center; word-wrap: break-word;'>- 상품별대출 거래실적(가)~마)) 연동 옵션 감면금리항목 (최대 0.80%) 가) 급여(연금) 및 가맹점 결제대금(요양급여 포함) 자동이체 (배우자 포함) 0.20% 나) 자동이체(아파트관리비, 공과금, 통신요금) 건수(배우자 포함) 0.10% 다) 인터넷 또는 모바일뱅킹 이용 등록 0.10% 라) 예금평잔기준 0.20% 마) 신용카드회원(신규발급 포함) ① 매 3개월간 사용금액이 1백만원 이상 0.10% ② 매 3개월간 사용금액이 2백만원 이상 0.20%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>- 특별감면금리(가) ~ 바)) (최대 0.50%) 가)미성년자 3자녀 이상 가정의 전 세대원(부산광역시 발급 가족사랑카드를 가진 가정 포함). 대출 취급후 자녀출산 시에도 해당 0.20% 나)65세 이상 노부모 봉양자(배우자 부모 포함) 0.20% 다)장기 기증 등록자 0.10% 라)청첨장을 보유한 결혼예정자 또는 결혼후 3개월 이내인 신혼부부 0.20% 마)부동산전자계약서비스체결 0.10%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>최종금리</td><td style='text-align: center; word-wrap: break-word;'>- 최저 연 4.17% ~ 최고 연 5.67% (2023.06.12 현재) (최저금리는 프리미엄(필수) 0.20% 가산금리 적용 및 최대 우대금리 1.30% 모두 적용하는 경우, 최고금리는</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>8. 대출금리 ※대출금리는 기본금리와 가감금리에 의해 결정되며, 대 고객 적용금리는 신용도, 거래실적 등에 따라 차등 적용되 므로, 대출신</td></tr><tr><td>청 영업점으로 상담 하셔야 확인하실 수 있습니다.</td></tr><tr><td>변동 신잔액기준 COFIX : 3.09% (2023.06.12현재)</td></tr><tr><td>기준금리 ※ 신잔액기준 COFIX: 전국은행연합회에서 매월 고시하는 신잔액기준 자금조달비 지수를 기초로 은행에서 고시하는</td></tr><tr><td>금리</td></tr><tr><td>기본금리 신잔액기준 COFIX + 2.18%</td></tr><tr><td>- 주택금융신용보증기금출연료 납부대상 0.01%</td></tr><tr><td>가산금리 - 아파트외 (단독주택,다세대주택,도시형생활주택 등) 0.20%</td></tr><tr><td>- 금리상한 프리미엄(필수) 0.20%</td></tr><tr><td>- 상품별대출 거래실적(가)~마)) 연동 옵션 감면금리항목 (최대 0.80%)</td></tr><tr><td>가) 급여(연금) 및 가맹점 결제대금(요양급여 포함) 자동이체 (배우자 포함) 0.20%</td></tr><tr><td>나) 자동이체(아파트관리비, 공과금, 통신요금) 건수(배우자 포함) 0.10%</td></tr><tr><td>다) 인터넷 또는 모바일뱅킹 이용 등록 0.10%</td></tr><tr><td>라) 예금평잔기준 0.20%</td></tr><tr><td>마) 신용카드회원(신규발급 포함)</td></tr><tr><td>우대금리 ① 매 3개월간 사용금액이 1백만원 이상 0.10%</td></tr><tr><td>(최대 ② 매 3개월간 사용금액이 2백만원 이상 0.20%</td></tr><tr><td>1.30%) - 특별감면금리(가) ~ 바)) (최대 0.50%)</td></tr><tr><td>가)미성년자 3자녀 이상 가정의 전 세대원(부산광역시 발급 가족사랑카드를 가진 가정 포함). 대출 취급후 자녀출산</td></tr><tr><td>시에도 해당 0.20%</td></tr><tr><td>나)65세 이상 노부모 봉양자(배우자 부모 포함) 0.20%</td></tr><tr><td>다)장기 기증 등록자 0.10%</td></tr><tr><td>라)청첩장을 보유한 결혼예정자 또는 결혼후 3개월 이내인 신혼부부 0.20%</td></tr><tr><td>마)부동산전자계약서비스체결 0.10%</td></tr><tr><td>- 최저 연 4.17% ~ 최고 연 5.67% (2023.06.12 현재)</td></tr><tr><td>최종금리</td></tr><tr><td>(최저금리는 프리미엄(필수) 0.20% 가산금리 적용 및 최대 우대금리 1.30% 모두 적용하는 경우, 최고금리는</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    }
+  ],
+  "relations": []
+}

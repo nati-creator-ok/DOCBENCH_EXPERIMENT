@@ -1,0 +1,23 @@
+# Raw images — use git-lfs or mount from shared storage
+data/raw/
+
+# Generated outputs
+data/ground_truth/
+data/manifest.json
+data/exports/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+
+# Docker
+ls_data/
+
+# Label Studio
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db

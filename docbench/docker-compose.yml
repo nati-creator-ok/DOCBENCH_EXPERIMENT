@@ -1,0 +1,63 @@
+services:
+  docbench:
+    build: .
+    volumes:
+      - ./data:/workspace/data
+      - ./schemas:/workspace/schemas
+      - ./scripts:/workspace/scripts
+
+  label-studio:
+    image: heartexlabs/label-studio:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - ls_data:/label-studio/data
+      - ./data/raw:/label-studio/files
+    environment:
+      - LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED=true
+      - LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT=/label-studio/files
+
+  ml-backend:
+    build: ./ml_backend
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./data/raw:/data/raw:ro
+    environment:
+      - PADDLEOCR_URL=http://parser_paddleocr:8100/parse
+      - LOG_LEVEL=INFO
+    networks:
+      - default
+      - paddleocr_default
+
+  streamlit:
+    build: ./streamlit_app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/workspace/data
+      - ./scripts:/workspace/scripts:ro
+      - ./schemas:/workspace/schemas:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - DOCBENCH_PROJECT_ROOT=/workspace
+      - LABEL_STUDIO_EXTERNAL_URL=http://localhost:8080
+      - ML_BACKEND_URL=http://ml-backend:9090
+      - PADDLEOCR_URL=http://parser_paddleocr:8100
+      - PADDLEOCR_EXTERNAL_URL=http://localhost:17000
+      - LS_CONTAINER=docbench-label-studio-1
+      - LS_PROJECT_ID=1
+    depends_on:
+      - label-studio
+      - ml-backend
+    networks:
+      - default
+      - paddleocr_default
+
+volumes:
+  ls_data:
+
+networks:
+  paddleocr_default:
+    external: true
+    

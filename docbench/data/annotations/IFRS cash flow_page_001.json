@@ -1,0 +1,432 @@
+{
+  "doc_id": "IFRS cash flow_page_001",
+  "page_info": {
+    "image_path": "IFRS cash flow_page_001.png",
+    "source_file": "IFRS cash flow.pdf",
+    "page_no": 1,
+    "width": 2481,
+    "height": 3508,
+    "attributes": {
+      "data_source": "pdf_native",
+      "language": "en",
+      "layout": "single_column",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "title",
+      "poly": [
+        251.98,
+        680.78,
+        559.22,
+        680.78,
+        559.22,
+        742.67,
+        251.98,
+        742.67
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "IFRS cash flow"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "table",
+      "poly": [
+        247.56,
+        804.56,
+        892.98,
+        804.56,
+        892.98,
+        1186.95,
+        247.56,
+        1186.95
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "£m\n2019\n2018\nCash flows from:\noperating activities\n11.1\n102.6\ninvesting activities\n75.5\n(0.4)\nfinancing activities\n(122.4)\n(90.8)\nNet change in\ncash and cash\nequivalents\n(35.8)\n11.4",
+      "html": "<table border=\"1\"><tr><td>£m</td><td>2019</td><td>2018</td></tr><tr><td>Cash flows from:</td><td></td><td></td></tr><tr><td>operating activities</td><td>11.1</td><td>102.6</td></tr><tr><td>investing activities</td><td>75.5</td><td>(0.4)</td></tr><tr><td>financing activities</td><td>(122.4)</td><td>(90.8)</td></tr><tr><td>Net change in</td><td></td><td></td></tr><tr><td>cash and cash</td><td></td><td></td></tr><tr><td>equivalents</td><td>(35.8)</td><td>11.4</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_en",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 3,
+      "category_type": "text_block",
+      "poly": [
+        249.77,
+        1233.37,
+        879.72,
+        1233.37,
+        879.72,
+        1370.41,
+        249.77,
+        1370.41
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "The key drivers of the decrease in cash and\ncash equivalents of £35.8 million in the\nyear are discussed below."
+    },
+    {
+      "anno_id": 4,
+      "category_type": "text_block",
+      "poly": [
+        256.4,
+        1416.83,
+        886.35,
+        1416.83,
+        886.35,
+        1777.11,
+        256.4,
+        1777.11
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "Cash flows from operating activities of\n£11.1 million were £91.5 million lower than\n2018, largely due to the reduction in\nunderlying earnings of £65.9 million (see\nincome statement section) and the early\nsettlement of interest rate swaps of £52.4\nmillion, partially offset by improvements in\nworking capital of £32.2 million."
+    },
+    {
+      "anno_id": 5,
+      "category_type": "text_block",
+      "poly": [
+        251.98,
+        1823.53,
+        881.93,
+        1823.53,
+        881.93,
+        2104.24,
+        251.98,
+        2104.24
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "Cash flows from investing activities mainly\nreflected cash inflows related to the part\ndisposal of intu Derby of £96.7 million and\nother sundry disposals of £75.3 million,\npartially offset by capital expenditure\nduring the year of £127.7 million."
+    },
+    {
+      "anno_id": 6,
+      "category_type": "text_block",
+      "poly": [
+        249.77,
+        2148.45,
+        855.4,
+        2148.45,
+        855.4,
+        2331.91,
+        249.77,
+        2331.91
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "Cash flows from financing activities\nprimarily reflected net borrowings repaid\nin the year (see debt activity section on\npage 36)."
+    },
+    {
+      "anno_id": 7,
+      "category_type": "header",
+      "poly": [
+        2038.18,
+        3.62,
+        2481.0,
+        3.62,
+        2481.0,
+        286.72,
+        2038.18,
+        286.72
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "Strategic report\nGovernance\nFinancial statements\nOther information"
+    },
+    {
+      "anno_id": 8,
+      "category_type": "text_block",
+      "poly": [
+        934.01,
+        666.12,
+        2345.89,
+        666.12,
+        2345.89,
+        876.09,
+        934.01,
+        876.09
+      ],
+      "order": 8,
+      "ignore": false,
+      "text": "Subsequent to the year end, we have received the final ratifications required for full\nplanning to become effective and therefore we expect the positive impact on retained\nearnings to reverse once these arrangements are formally concluded. In this event\nEPRA NAV per share would have been 143 pence."
+    },
+    {
+      "anno_id": 9,
+      "category_type": "title",
+      "poly": [
+        938.32,
+        891.86,
+        1270.35,
+        891.86,
+        1270.35,
+        957.4,
+        938.32,
+        957.4
+      ],
+      "order": 9,
+      "ignore": false,
+      "text": "Debt measures"
+    },
+    {
+      "anno_id": 10,
+      "category_type": "table",
+      "poly": [
+        940.98,
+        1017.94,
+        2336.83,
+        1017.94,
+        2336.83,
+        1492.4,
+        940.98,
+        1492.4
+      ],
+      "order": 10,
+      "ignore": false,
+      "text": "Notes\n2019\n2018\nChange\nDebt to assets ratio\nA\n67.8%\n53.1%\n14.7%\nInterest cover\nB\n1.67x\n1.91x\n–0.24x\nWeighted average debt maturity\n5.0 years\n5.8 years\n–0.8 years\nWeighted average cost of gross debt\n(excluding RCF)\n4.3%\n4.2%\n–0.1%\nProportion of gross debt with\ninterest rate protection\n88%\n84%\n4%\nImmediately available cash and\nfacilities\nC\n£241.5m\n£246.8m\n£(5.3)m",
+      "html": "<table border=\"1\"><tr><td>67.8%</td><td>53.1%\n1.91x\n5.8 years\n4.2%\n84%\n£246.8m</td></tr><tr><td>1.67x</td><td></td></tr><tr><td>5.0 years</td><td></td></tr><tr><td>4.3%</td><td></td></tr><tr><td>88%</td><td></td></tr><tr><td>£241.5m</td><td></td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_en",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 11,
+      "category_type": "title",
+      "poly": [
+        950.94,
+        1530.25,
+        1304.86,
+        1530.25,
+        1304.86,
+        1571.42,
+        950.94,
+        1571.42
+      ],
+      "order": 11,
+      "ignore": false,
+      "text": "A Debt to asset ratio"
+    },
+    {
+      "anno_id": 12,
+      "category_type": "text_block",
+      "poly": [
+        942.44,
+        1580.51,
+        2207.13,
+        1580.51,
+        2207.13,
+        1715.12,
+        942.44,
+        1715.12
+      ],
+      "order": 12,
+      "ignore": false,
+      "text": "Our debt to assets ratio increased to 67.8 per cent in 2019 due to the property\nrevaluation deficit in the year. This reduces to 65.3 per cent when adjusted for\nexpected disposal proceeds from intu Puerto Venecia and intu Asturias."
+    },
+    {
+      "anno_id": 13,
+      "category_type": "title",
+      "poly": [
+        947.5,
+        1760.81,
+        1224.03,
+        1760.81,
+        1224.03,
+        1799.45,
+        947.5,
+        1799.45
+      ],
+      "order": 13,
+      "ignore": false,
+      "text": "B Interest cover"
+    },
+    {
+      "anno_id": 14,
+      "category_type": "text_block",
+      "poly": [
+        947.5,
+        1809.61,
+        2279.3,
+        1809.61,
+        2279.3,
+        1893.38,
+        947.5,
+        1893.38
+      ],
+      "order": 14,
+      "ignore": false,
+      "text": "Interest cover of 1.67x remains above our target minimum level of 1.60x although\nit has reduced in 2019 as a result of the reduction in net rental income."
+    },
+    {
+      "anno_id": 15,
+      "category_type": "title",
+      "poly": [
+        950.53,
+        1936.22,
+        1672.34,
+        1936.22,
+        1672.34,
+        1987.05,
+        950.53,
+        1987.05
+      ],
+      "order": 15,
+      "ignore": false,
+      "text": "C Immediately available cash and facilities"
+    },
+    {
+      "anno_id": 16,
+      "category_type": "text_block",
+      "poly": [
+        949.44,
+        1992.55,
+        2341.63,
+        1992.55,
+        2341.63,
+        2263.69,
+        949.44,
+        2263.69
+      ],
+      "order": 16,
+      "ignore": false,
+      "text": "Immediately available cash and facilities has reduced in the year by £5.3 million\nto £241.5 million at 31 December 2019. This excludes the rents collected at the end\nof December 2019 which relate to the first quarter of 2020 and remain in the debt\nstructures until interest payments are made. At 10 March 2020, immediately available\ncash and facilities is £200.3 million, which will be augmented by the intu Puerto\nVenecia sales proceeds expected to be received in early April."
+    },
+    {
+      "anno_id": 17,
+      "category_type": "title",
+      "poly": [
+        951.59,
+        2305.85,
+        1154.05,
+        2305.85,
+        1154.05,
+        2355.61,
+        951.59,
+        2355.61
+      ],
+      "order": 17,
+      "ignore": false,
+      "text": "Financing"
+    },
+    {
+      "anno_id": 18,
+      "category_type": "text_block",
+      "poly": [
+        956.09,
+        2364.34,
+        2251.86,
+        2364.34,
+        2251.86,
+        2497.52,
+        956.09,
+        2497.52
+      ],
+      "order": 18,
+      "ignore": false,
+      "text": "Central to our strategy is fixing the balance sheet, with the key aim to increase\nshort-term liquidity and increase headroom to deal with any potential covenant\nbreaches and the upcoming financing activity, from early 2021 onwards."
+    },
+    {
+      "anno_id": 19,
+      "category_type": "title",
+      "poly": [
+        955.02,
+        2541.97,
+        1119.32,
+        2541.97,
+        1119.32,
+        2583.04,
+        955.02,
+        2583.04
+      ],
+      "order": 19,
+      "ignore": false,
+      "text": "Disposals"
+    },
+    {
+      "anno_id": 20,
+      "category_type": "list_item",
+      "poly": [
+        950.17,
+        2586.89,
+        2267.67,
+        2586.89,
+        2267.67,
+        2970.39,
+        950.17,
+        2970.39
+      ],
+      "order": 20,
+      "ignore": false,
+      "text": "In the year we completed or agreed £469.4 million of asset disposals:\n—\n— part disposal of intu Derby completed for £186.3 million\n—\n— disposed of £82.1 million of sundry assets, including Sprucefield retail park\n(£40.0 million), Waterfront business park at intu Merry Hill (£15.5 million) and\nKing George V dock (see note 35 for further details)\n—\n— exchanged contracts on the disposal of intu Puerto Venecia for £201.0 million\n(€237.7 million)"
+    },
+    {
+      "anno_id": 21,
+      "category_type": "text_block",
+      "poly": [
+        935.26,
+        2998.37,
+        2235.2,
+        2998.37,
+        2235.2,
+        3107.09,
+        935.26,
+        3107.09
+      ],
+      "order": 21,
+      "ignore": false,
+      "text": "Since the year end we have announced and completed the sale of intu Asturias\nfor £122.6 million (€145.0 million)."
+    },
+    {
+      "anno_id": 22,
+      "category_type": "reference",
+      "poly": [
+        1671.63,
+        3387.01,
+        2177.76,
+        3387.01,
+        2177.76,
+        3427.34,
+        1671.63,
+        3427.34
+      ],
+      "order": 22,
+      "ignore": false,
+      "text": "intu properties plc  Annual report 2019"
+    },
+    {
+      "anno_id": 23,
+      "category_type": "page_number",
+      "poly": [
+        2287.42,
+        3373.52,
+        2353.96,
+        3373.52,
+        2353.96,
+        3440.06,
+        2287.42,
+        3440.06
+      ],
+      "order": 23,
+      "ignore": false,
+      "text": "35"
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,217 @@
+{
+  "doc_id": "testify_page_001",
+  "page_info": {
+    "image_path": "testify_page_001.png",
+    "source_file": "testify.pdf",
+    "page_no": 1,
+    "width": 2475,
+    "height": 3225,
+    "attributes": {
+      "data_source": "pdf_native",
+      "language": "en",
+      "layout": "single_column",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "header",
+      "poly": [
+        365.6,
+        82.69,
+        2132.64,
+        82.69,
+        2132.64,
+        283.77,
+        365.6,
+        283.77
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "INSIGHT ENTERPRISES, INC.\nMANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION\nAND RESULTS OF OPERATIONS (continued)"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "title",
+      "poly": [
+        329.53,
+        307.54,
+        777.21,
+        307.54,
+        777.21,
+        373.2,
+        329.53,
+        373.2
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "Operating Expenses."
+    },
+    {
+      "anno_id": 3,
+      "category_type": "text_block",
+      "poly": [
+        252.83,
+        391.51,
+        2227.96,
+        391.51,
+        2227.96,
+        542.54,
+        252.83,
+        542.54
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "Selling and Administrative Expenses. Selling and administrative expenses increased $124.2\nmillion in 2019 compared to 2018. Our selling and administrative expenses by major expense type for\n2019 and 2018 were as follows (dollars in thousands):"
+    },
+    {
+      "anno_id": 4,
+      "category_type": "table",
+      "poly": [
+        232.96,
+        580.28,
+        2223.69,
+        580.28,
+        2223.69,
+        1133.45,
+        232.96,
+        1133.45
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "2019\n2018\nChange\nPersonnel costs, including teammate benefits ............ $\n684,837\n$\n593,955\n$\n90,882\nDepreciation and amortization .................................\n46,209\n37,458\n8,751\nFacility expenses ...................................................\n30,945\n26,396\n4,549\nTravel and entertainment........................................\n28,402\n25,656\n2,746\nLegal and professional fees .....................................\n16,839\n16,103\n736\nMarketing .............................................................\n11,597\n10,345\n1,252\nOther ...................................................................\n61,908\n46,616\n15,292\nTotal .................................................................... $\n880,737\n$\n756,529\n$\n124,208\nPercentage of net sales...........................................\n11.4%\n10.7%",
+      "html": "<table border=\"1\"><tr><td></td><td>2019</td><td>2018</td><td>Change</td></tr><tr><td>Personnel costs, including teammate benefits$</td><td>684,837 $</td><td>593,955 $</td><td>90,882</td></tr><tr><td>Depreciation and amortization</td><td>46,209</td><td>37,458</td><td>8,751</td></tr><tr><td>Facility expenses</td><td>30,945</td><td>26,396</td><td>4,549</td></tr><tr><td>Travel and entertainment</td><td>28,402</td><td>25,656</td><td>2,746</td></tr><tr><td>Legal and professional fees</td><td>16,839</td><td>16,103</td><td>736</td></tr><tr><td>Marketing</td><td>11,597</td><td>10,345</td><td>1,252</td></tr><tr><td>Other</td><td>61,908</td><td>46,616</td><td>15,292</td></tr><tr><td>Total$</td><td>880,737 $</td><td>756,529 $</td><td>124,208</td></tr><tr><td>Percentage of net sales</td><td>11.4%</td><td>10.7%</td><td></td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_en",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 5,
+      "category_type": "text_block",
+      "poly": [
+        234.21,
+        1155.37,
+        2224.11,
+        1155.37,
+        2224.11,
+        1536.25,
+        234.21,
+        1536.25
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "Selling and administrative expenses increased approximately 70 basis points as a percentage of\nnet sales in 2019 compared to 2018. The increase in expenses reflects the addition of PCM to our\nNorth America and EMEA segments, effective August 30, 2019. The addition of PCM and increased\nvariable compensation resulting from increased sales and gross profit in 2019 compared to 2018 were\nthe primary drivers for the $90.9 million increase in personnel costs. PCM was also the primary driver\nfor year over year increases in facilities, travel and entertainment, and marketing expenses.\nDepreciation and amortization expense increased approximately $8.8 million year over year, primarily\ndue to additional amortization expense on newly acquired intangible assets."
+    },
+    {
+      "anno_id": 6,
+      "category_type": "text_block",
+      "poly": [
+        248.74,
+        1564.97,
+        2225.68,
+        1564.97,
+        2225.68,
+        1895.59,
+        248.74,
+        1895.59
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "Severance and Restructuring Expenses. During 2019, we recorded severance expense, net of\nadjustments, totaling $5.4 million. The North America and EMEA charges related to severance actions\ntaken to realign roles and responsibilities subsequent to the acquisition of PCM in August 2019, as well\nas a headcount reduction as part of cost reduction initiatives in the fourth quarter of 2019. For 2019,\ncharges were partially offset by immaterial adjustments for changes in estimates of previous accruals\nas cash payments were made during the year. During 2018, we recorded severance expense, net of\nadjustments, totaling $3.4 million."
+    },
+    {
+      "anno_id": 7,
+      "category_type": "text_block",
+      "poly": [
+        246.15,
+        1919.94,
+        2189.41,
+        1919.94,
+        2189.41,
+        2117.9,
+        246.15,
+        2117.9
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "Acquisition-related Expenses. During 2019, we incurred $11.3 million in direct third-party\ncosts related to the acquisition of PCM. Comparatively, during 2018, we incurred $282,000 in such\ncosts related to the acquisition of Cardinal. See Note 20 to the Consolidated Financial Statements in\nPart II, Item 8 of this report for further discussion of acquisitions."
+    },
+    {
+      "anno_id": 8,
+      "category_type": "title",
+      "poly": [
+        321.29,
+        2142.77,
+        1072.68,
+        2142.77,
+        1072.68,
+        2204.95,
+        321.29,
+        2204.95
+      ],
+      "order": 8,
+      "ignore": false,
+      "text": "Non-Operating (Income) Expense."
+    },
+    {
+      "anno_id": 9,
+      "category_type": "text_block",
+      "poly": [
+        243.56,
+        2238.64,
+        2194.59,
+        2238.64,
+        2194.59,
+        2555.26,
+        243.56,
+        2555.26
+      ],
+      "order": 9,
+      "ignore": false,
+      "text": "Interest Expense, net. Interest expense, net primarily relates to borrowings under our\nfinancing facilities and imputed interest under our convertible notes and inventory financing facilities,\npartially offset by interest income generated from interest earned on cash and cash equivalent bank\nbalances. Interest expense increased 30%, or $6.8 million, in 2019 compared to 2018 due primarily\nto higher average daily balances under our debt facilities, in 2019 compared to 2018, while imputed\ninterest under our inventory financing facilities increased $200,000 to $10.8 million in 2019 and\nimputed interest under our convertible senior notes was $3.7 million in 2019."
+    },
+    {
+      "anno_id": 10,
+      "category_type": "text_block",
+      "poly": [
+        256.51,
+        2583.24,
+        2204.95,
+        2583.24,
+        2204.95,
+        2918.0,
+        256.51,
+        2918.0
+      ],
+      "order": 10,
+      "ignore": false,
+      "text": "Other Expense (Income), Net. Other expense (income), net, consists primarily of foreign\ncurrency exchange gains and losses. Foreign currency exchange gains and losses result from foreign\ncurrency transactions, including foreign currency derivative contracts and intercompany balances that\nare not considered long-term in nature. The change in net foreign currency exchange gains/losses is\ndue primarily to the underlying changes in the applicable exchange rates, partially mitigated by our\nuse of foreign exchange forward contracts to offset the effects of fluctuations in foreign currencies on\ncertain of our non-functional currency assets and liabilities."
+    },
+    {
+      "anno_id": 11,
+      "category_type": "page_number",
+      "poly": [
+        1199.64,
+        3105.81,
+        1279.96,
+        3105.81,
+        1279.96,
+        3175.77,
+        1199.64,
+        3175.77
+      ],
+      "order": 11,
+      "ignore": false,
+      "text": "32"
+    }
+  ],
+  "relations": []
+}

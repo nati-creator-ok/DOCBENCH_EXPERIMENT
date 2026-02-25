@@ -1,0 +1,302 @@
+{
+  "doc_id": "Employee Benefit Plans_page_001",
+  "page_info": {
+    "image_path": "Employee Benefit Plans_page_001.png",
+    "source_file": "Employee Benefit Plans.pdf",
+    "page_no": 1,
+    "width": 2475,
+    "height": 3225,
+    "attributes": {
+      "data_source": "",
+      "language": "en",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "title",
+      "poly": [
+        163.0,
+        138.0,
+        663.0,
+        138.0,
+        663.0,
+        189.0,
+        163.0,
+        189.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "12. Employee Benefit Plans"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "title",
+      "poly": [
+        162.0,
+        213.0,
+        454.0,
+        213.0,
+        454.0,
+        263.0,
+        162.0,
+        263.0
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "ACI 401(k) Plan"
+    },
+    {
+      "anno_id": 3,
+      "category_type": "text_block",
+      "poly": [
+        160.0,
+        289.0,
+        2315.0,
+        289.0,
+        2315.0,
+        593.0,
+        160.0,
+        593.0
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "The ACI 401(k) Plan is a defined contribution plan covering all domestic employees of the Company. Participants may contribute up to 75% of their annual eligible compensation up to a maximum of $19,000 (for employees who are under the age of 50 on December 31, 2019) or a maximum of $25,000 (for employees aged 50 or older on December 31, 2019). After one year of service, the Company matches 100% of the first 4% of eligible participant contributions and 50% of the next 4% of eligible participant contributions, not to exceed $5,000 per employee annually. Company contributions charged to expense were $6.4 million during both the years ended December 31, 2019 and 2018, and $5.3 million during the year ended December 31, 2017."
+    },
+    {
+      "anno_id": 4,
+      "category_type": "title",
+      "poly": [
+        163.0,
+        637.0,
+        1120.0,
+        637.0,
+        1120.0,
+        685.0,
+        163.0,
+        685.0
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "ACI Worldwide EMEA Group Personal Pension Scheme"
+    },
+    {
+      "anno_id": 5,
+      "category_type": "text_block",
+      "poly": [
+        159.0,
+        713.0,
+        2316.0,
+        713.0,
+        2316.0,
+        1017.0,
+        159.0,
+        1017.0
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "The ACI Worldwide EMEA Group Personal Pension Scheme is a defined contribution plan covering substantially all ACI Worldwide (EMEA) Limited (“ACI-EMEA”) employees. For those ACI-EMEA employees who elect to participate in the plan, the Company contributes a minimum of 8.5% of eligible compensation to the plan for employees employed at December 1, 2000 (up to a maximum of 15.5% for employees aged over 55 years on December 1, 2000) or from 6% to 10% of eligible compensation for employees employed subsequent to December 1, 2000. ACI-EMEA contributions charged to expense were $1.5 million during the year ended December 31, 2019, and $1.6 million during both the years ended December 31, 2018 and 2017."
+    },
+    {
+      "anno_id": 6,
+      "category_type": "title",
+      "poly": [
+        163.0,
+        1056.0,
+        485.0,
+        1056.0,
+        485.0,
+        1104.0,
+        163.0,
+        1104.0
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "13. Income Taxes"
+    },
+    {
+      "anno_id": 7,
+      "category_type": "text_block",
+      "poly": [
+        159.0,
+        1128.0,
+        2312.0,
+        1128.0,
+        2312.0,
+        1234.0,
+        159.0,
+        1234.0
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "On December 22, 2017, the Tax Cuts and Jobs Act (“Tax Act”) was signed into U.S. Law. As of December 31, 2018, the Company had completed its accounting for the tax effects related to the enactment of the Tax Act."
+    },
+    {
+      "anno_id": 8,
+      "category_type": "text_block",
+      "poly": [
+        159.0,
+        1278.0,
+        2316.0,
+        1278.0,
+        2316.0,
+        1485.0,
+        159.0,
+        1485.0
+      ],
+      "order": 8,
+      "ignore": false,
+      "text": "The Tax Act reduced the U.S. federal corporate income tax rate from 35% to 21%, effective January 1, 2018. During the year ended December 31, 2017, the Company remeasured certain deferred tax assets and liabilities and recorded a $15.0 million provisional tax charge. During the year ended December 31, 2018, the Company reduced the initial provisional tax charge by recording a $4.9 million benefit related to accelerated tax deductions claimed on the 2018 U.S. Federal Income Tax Return."
+    },
+    {
+      "anno_id": 9,
+      "category_type": "text_block",
+      "poly": [
+        160.0,
+        1527.0,
+        2318.0,
+        1527.0,
+        2318.0,
+        1735.0,
+        160.0,
+        1735.0
+      ],
+      "order": 9,
+      "ignore": false,
+      "text": "The Tax Act required U.S. companies to pay a one-time transition tax on certain unremitted foreign earnings. During the year ended December 31, 2017, the Company recorded a $20.9 million provisional tax charge based on post-1986 earnings and profits of foreign subsidiaries that were previously deferred from U.S. income taxes. Upon further analysis, the Company reduced the initial provisional tax charge by recording an $8.1 million benefit during the year ended December 31, 2018."
+    },
+    {
+      "anno_id": 10,
+      "category_type": "text_block",
+      "poly": [
+        158.0,
+        1778.0,
+        2312.0,
+        1778.0,
+        2312.0,
+        1882.0,
+        158.0,
+        1882.0
+      ],
+      "order": 10,
+      "ignore": false,
+      "text": "During the year ended December 31, 2018, the Company recorded a $15.5 million valuation allowance on its deferred tax asset related to U.S. foreign tax credits based upon business conditions and tax laws in effect at that time."
+    },
+    {
+      "anno_id": 11,
+      "category_type": "text_block",
+      "poly": [
+        159.0,
+        1929.0,
+        2315.0,
+        1929.0,
+        2315.0,
+        2084.0,
+        159.0,
+        2084.0
+      ],
+      "order": 11,
+      "ignore": false,
+      "text": "During the year ended December 31, 2019, following the acquisition of Speedpay, the Company determined it will more likely than not be able to utilize foreign tax credits in future years due to additional income generated by Speedpay; therefore, the Company released the $15.5 million valuation allowance that had been established on this deferred tax asset."
+    },
+    {
+      "anno_id": 12,
+      "category_type": "text_block",
+      "poly": [
+        160.0,
+        2128.0,
+        2312.0,
+        2128.0,
+        2312.0,
+        2234.0,
+        160.0,
+        2234.0
+      ],
+      "order": 12,
+      "ignore": false,
+      "text": "The Tax Act subjects a U.S. shareholder to tax on global intangible low-taxed income (\"GILTI\") earned by certain foreign subsidiaries. The Company has elected to account for GILTI in the year the tax is incurred."
+    },
+    {
+      "anno_id": 13,
+      "category_type": "text_block",
+      "poly": [
+        160.0,
+        2277.0,
+        2315.0,
+        2277.0,
+        2315.0,
+        2533.0,
+        160.0,
+        2533.0
+      ],
+      "order": 13,
+      "ignore": false,
+      "text": "Prior to 2018, the Company considered all earnings in foreign subsidiaries to be indefinitely reinvested, and accordingly, recorded no deferred income taxes related to unremitted earnings. As of December 31, 2019 and 2018, the Company considered only the earnings in its Indian subsidiaries to be indefinitely reinvested. The earnings of all other foreign subsidiaries are no longer considered indefinitely reinvested. The Company is also permanently reinvested for outside book/tax basis differences related to foreign subsidiaries."
+    },
+    {
+      "anno_id": 14,
+      "category_type": "text_block",
+      "poly": [
+        162.0,
+        2579.0,
+        2057.0,
+        2579.0,
+        2057.0,
+        2632.0,
+        162.0,
+        2632.0
+      ],
+      "order": 14,
+      "ignore": false,
+      "text": "For financial reporting purposes, income before income taxes includes the following components (in thousands):"
+    },
+    {
+      "anno_id": 15,
+      "category_type": "table",
+      "poly": [
+        165.0,
+        2660.0,
+        2309.0,
+        2660.0,
+        2309.0,
+        2963.0,
+        165.0,
+        2963.0
+      ],
+      "order": 15,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan=\"2\"></td><td colspan=\"3\">Years Ended December 31,</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2019</td><td style='text-align: center; word-wrap: break-word;'>2018</td><td style='text-align: center; word-wrap: break-word;'>2017</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>United States</td><td style='text-align: center; word-wrap: break-word;'>$ (16,317)</td><td style='text-align: center; word-wrap: break-word;'>$ 16,312</td><td style='text-align: center; word-wrap: break-word;'>$ (42,863)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Foreign</td><td style='text-align: center; word-wrap: break-word;'>88,527</td><td style='text-align: center; word-wrap: break-word;'>75,487</td><td style='text-align: center; word-wrap: break-word;'>86,435</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Total</td><td style='text-align: center; word-wrap: break-word;'>$ 72,210</td><td style='text-align: center; word-wrap: break-word;'>$ 91,799</td><td style='text-align: center; word-wrap: break-word;'>$ 43,572</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td></td><td>United States</td><td>$</td><td>(16,317</td><td>)</td><td></td><td>$</td><td>16,312</td><td></td><td></td><td>$</td><td>(42,863</td><td>)</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_en",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 16,
+      "category_type": "page_number",
+      "poly": [
+        1216.0,
+        3114.0,
+        1264.0,
+        3114.0,
+        1264.0,
+        3155.0,
+        1216.0,
+        3155.0
+      ],
+      "order": 16,
+      "ignore": false,
+      "text": "79"
+    }
+  ],
+  "relations": []
+}

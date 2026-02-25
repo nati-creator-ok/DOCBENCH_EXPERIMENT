@@ -1,0 +1,47 @@
+{
+  "doc_id": "(2023.06.12)BNK금리상한모기지론_page_004",
+  "page_info": {
+    "image_path": "(2023.06.12)BNK금리상한모기지론_page_004.png",
+    "source_file": "(2023.06.12)BNK금리상한모기지론.pdf",
+    "page_no": 4,
+    "width": 3508,
+    "height": 2481,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "table",
+      "poly": [
+        164.0,
+        304.0,
+        3346.0,
+        304.0,
+        3346.0,
+        2177.0,
+        164.0,
+        2177.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'></td><td colspan=\"4\">· 이자 등의 계산단위는 원으로 하고 산출한 이자 금액의 원미만은 버립니다.\n☐ 주의 사항\n· 이 대출은 금리변동주기(대출거래 약정서에 표기) 마다 기준금리 변경 시 금리가 변동됩니다.</td></tr><tr><td rowspan=\"2\">9. 중도상환수수료</td><td colspan=\"4\">· 대출기간 중 대출금의 전부 또는 일부를 상환하는 경우 은행에서 정한 기준에 따라 중도상환수수료를 부담 하셔야 합니다.\n중도상환금액 X 아래수수료율 X대출잔여일수/대출기간(일수)\n위 산식의 대출기간산정은 3년이 초과하는 경우 3년(일수)으로 계산</td></tr><tr><td colspan=\"4\">대출취급 후 3년 이내 상환: 1.30%</td></tr><tr><td rowspan=\"4\">10. 대출관련 비용</td><td colspan=\"4\">· 인지세\n- 「인지세법」에 따라 대출약정시 납부하는 세금으로 대출금액에 따라 세액이 차등적용되며, 은행과 고객이 각각 50% 부담</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>대출금액</td><td style='text-align: center; word-wrap: break-word;'>5천만원 이하</td><td style='text-align: center; word-wrap: break-word;'>5천만원 초과\n~ 1억원 이하</td><td style='text-align: center; word-wrap: break-word;'>1억원 초과\n~ 10억원 이하</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>인지세액</td><td style='text-align: center; word-wrap: break-word;'>비과세</td><td style='text-align: center; word-wrap: break-word;'>7만원\n(각각 3만5천원)</td><td style='text-align: center; word-wrap: break-word;'>15만원\n(각각 7만5천원)</td></tr><tr><td colspan=\"4\">· 담보취득비용\n- (근저당권 설정시) 국민주택채권매입 관련 할인비용은 고객이 부담\n다만, 정확한 비용은 대출 실행일에 확정\n· 근저당권의 채권최고액 감액 및 근저당권 말소비용은 고객이 부담\n· 기타비용으로 부담주체가 불명확한 경우 (은행과 채무자 50% 균등 부담)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11. 금리변동주기</td><td colspan=\"4\">3개월, 6개월 또는 12개월</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12. 담보 조건</td><td colspan=\"4\">· 대상주택 (대지포함) 근저당권 설정\n· 소액보증금보증제도(소액임차보증금 차감액만큼대출한도를 증가시킬 수 있는 보험증권 또는 보증서를말함)\n- 서울보증보험 MCI: 보증료 은행부담\n- 한국주택금융공사 구입자금보증: 보증료 은행 부담</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13. 금융소비자가\n알아두실 사항</td><td colspan=\"4\">1. 대출의 만기가 도래하여 상환 기일이 연장되거나, 연장에 따른 대출이율이 변경될 경우(대출이자율\n적용방식의 변경은 제외)에도 은행에서 정한 연장기준을 따르기로 합니다.\n2. 대출의 만기도래 시 고객님의 재직상태, 신용상태 및 은행의 심사기준에 따라 대출이 연장되지 않을 수도 있고,</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>9. 중도상환수수료</td><td>▪ 대출기간 중 대출금의 전부 또는 일부를 상환하는 경우 은행에서 정한 기준에 따라 중도상환수수료를 부담 하셔야 합니다.\n중도상환금액 X 아래수수료율 X대출잔여일수/대출기간(일수)\n위 산식의 대출기간산정은 3년이 초과하는 경우 3년(일수)으로 계산\n대출취급 후 3년 이내 상환: 1.30%</td></tr><tr><td>10. 대출관련 비용</td><td>▪ 인지세\n- 「인지세법」에 따라 대출약정시 납부하는 세금으로 대출금액에 따라 세액이 차등적용되며, 은행과 고객이 각각 50% 부담\n5천만원 초과 1억원 초과\n대출금액 5천만원 이하 10억원 초과\n~ 1억원 이하 ~ 10억원 이하\n7만원 15만원 35만원\n인지세액 비과세\n(각각 3만5천원) (각각 7만5천원) (각각 17만 천 )\n▪ 담보취득비용\n- (근저당권 설정시) 국민주택채권매입 관련 할인비용은 고객이 부담\n다만, 정확한 비용은 대출 실행일에 확정\n▪ 근저당권의 채권최고액 감액 및 근저당권 말소비용은 고객이 부담\n▪ 기타비용으로 부담주체가 불명확한 경우 (은행과 채무자 50% 균등 부담)</td></tr><tr><td>11. 금리변동주기</td><td>3개월, 6개월 또는 12개월</td></tr><tr><td>12. 담보 조건</td><td>▪ 대상주택 (대지포함) 근저당권 설정\n▪ 소액보증금보증제도(소액임차보증금 차감액만큼대출한도를 증가시킬수 있는 보험증권 또는 보증서를말함)\n- 서울보증보험 MCI: 보증료 은행부담\n- 한국주택금융공사 구입자금보증: 보증료 은행 부담</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    }
+  ],
+  "relations": []
+}

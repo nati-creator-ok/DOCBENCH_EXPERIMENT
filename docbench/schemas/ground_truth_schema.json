@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "docbench-ground-truth-v1",
+  "title": "DocBench Ground Truth Schema (OmniDocBench-compatible)",
+  "description": "Schema for document parsing benchmark ground truth. Compatible with OmniDocBench format.",
+  "type": "array",
+  "items": { "$ref": "#/$defs/page" },
+  "$defs": {
+    "page": {
+      "type": "object",
+      "required": ["page_info", "layout_dets"],
+      "properties": {
+        "page_info": { "$ref": "#/$defs/page_info" },
+        "layout_dets": {
+          "type": "array",
+          "description": "Layout detection annotations (blocks/regions).",
+          "items": { "$ref": "#/$defs/layout_det" }
+        },
+        "extra": {
+          "type": "object",
+          "properties": {
+            "relation": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/relation" }
+            }
+          }
+        }
+      }
+    },
+    "page_info": {
+      "type": "object",
+      "required": ["image_path", "width", "height"],
+      "properties": {
+        "image_path": {
+          "type": "string",
+          "description": "Relative path to the page image."
+        },
+        "page_no": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "1-indexed page number within the source document."
+        },
+        "width": {
+          "type": "number",
+          "description": "Page image width in pixels."
+        },
+        "height": {
+          "type": "number",
+          "description": "Page image height in pixels."
+        },
+        "page_attribute": { "$ref": "#/$defs/page_attribute" }
+      }
+    },
+    "page_attribute": {
+      "type": "object",
+      "description": "Classification metadata for the page.",
+      "properties": {
+        "data_source": {
+          "type": "string",
+          "enum": ["", "academic_literature", "PPT2PDF", "book", "colorful_textbook",
+                   "exam_paper", "note", "magazine", "research_report", "newspaper"],
+          "description": "Document origin type."
+        },
+        "language": {
+          "type": "string",
+          "enum": ["", "english", "simplified_chinese", "en_ch_mixed"],
+          "description": "Primary language of the page."
+        },
+        "layout": {
+          "type": "string",
+          "enum": ["", "single_column", "double_column", "three_column", "1andmore_column", "other_layout"],
+          "description": "Page layout type."
+        },
+        "special_issue": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Known quality or content issues."
+        }
+      }
+    },
+    "layout_det": {
+      "type": "object",
+      "required": ["anno_id", "category_type", "poly", "order"],
+      "properties": {
+        "anno_id": {
+          "type": "integer",
+          "description": "Unique annotation ID within this page."
+        },
+        "category_type": {
+          "type": "string",
+          "enum": [
+            "title", "text_block", "table", "figure",
+            "figure_caption", "figure_footnote",
+            "table_caption", "table_footnote",
+            "equation_isolated", "equation_caption",
+            "code_txt", "code_txt_caption",
+            "header", "footer", "page_number", "page_footnote",
+            "reference", "list_item", "abandon"
+          ],
+          "description": "Semantic type of the layout block."
+        },
+        "poly": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 8,
+          "maxItems": 8,
+          "description": "Bounding polygon [x1,y1, x2,y2, x3,y3, x4,y4] in pixels."
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Reading order position on the page."
+        },
+        "ignore": {
+          "type": "boolean",
+          "default": false,
+          "description": "If true, excluded from evaluation."
+        },
+        "text": {
+          "type": "string",
+          "description": "Ground-truth text content."
+        },
+        "html": {
+          "type": "string",
+          "description": "HTML markup (for tables)."
+        },
+        "latex": {
+          "type": "string",
+          "description": "LaTeX markup (for equations and tables)."
+        },
+        "line_with_spans": {
+          "type": "array",
+          "description": "Span-level annotations within this block.",
+          "items": { "$ref": "#/$defs/span" }
+        },
+        "merge_list": {
+          "type": "array",
+          "description": "Merged sub-elements.",
+          "items": { "$ref": "#/$defs/layout_det" }
+        },
+        "attribute": {
+          "type": "object",
+          "description": "Category-specific attributes.",
+          "additionalProperties": true
+        }
+      }
+    },
+    "span": {
+      "type": "object",
+      "required": ["category_type", "poly"],
+      "properties": {
+        "category_type": {
+          "type": "string",
+          "enum": ["text_span", "equation_inline", "equation_ignore", "footnote_mark"]
+        },
+        "poly": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 8,
+          "maxItems": 8
+        },
+        "text": { "type": "string" },
+        "latex": { "type": "string" }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "required": ["source_anno_id", "target_anno_id", "relation_type"],
+      "properties": {
+        "source_anno_id": { "type": "integer" },
+        "target_anno_id": { "type": "integer" },
+        "relation_type": {
+          "type": "string",
+          "enum": ["parent_son", "truncated"]
+        }
+      }
+    }
+  }
+}

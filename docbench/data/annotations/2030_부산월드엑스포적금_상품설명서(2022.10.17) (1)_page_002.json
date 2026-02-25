@@ -1,0 +1,64 @@
+{
+  "doc_id": "2030_부산월드엑스포적금_상품설명서(2022.10.17) (1)_page_002",
+  "page_info": {
+    "image_path": "2030_부산월드엑스포적금_상품설명서(2022.10.17) (1)_page_002.png",
+    "source_file": "2030_부산월드엑스포적금_상품설명서(2022.10.17) (1).pdf",
+    "page_no": 2,
+    "width": 2481,
+    "height": 3508,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "figure",
+      "poly": [
+        2066.0,
+        119.0,
+        2327.0,
+        119.0,
+        2327.0,
+        385.0,
+        2066.0,
+        385.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_2066_119_2327_385.jpg\" alt=\"Image\" width=\"10%\" />\n\nKOR BNK 부산은행\nwww.busanbank.co.kr\n\n</div>"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "table",
+      "poly": [
+        143.0,
+        218.0,
+        2326.0,
+        218.0,
+        2326.0,
+        2847.0,
+        143.0,
+        2847.0
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>(최대 1.90%)</td><td style='text-align: center; word-wrap: break-word;'>▪ 신규가입일 당시 영업점 및 인터넷 홈페이지에 고시한 조건별 우대이율 적용 ※ 우대이율 세부 내용 ① 비대면 채널 가입(상품서비스안내 동의) 우대이율 : 0.10%p — 비대면 채널을 통해 이 적금을 가입하거나, 창구에서 상품서비스안내에 동의한 경우 적용 ② 첫 거래 우대이율 : 0.50%p — 이 적금 가입일 전일 기준, 최근 3년간 부산은행 예금 · 적금 신규 가입 이력이 없는 경우 적용 ③ 엑스포 유치 응원 우대이율 : 0.30%p — (사)2030부산월드엑스포 범시민유치위원회 홈페이지(www.2030busanexpo.kr)에서 유치 응원 한마디를 남긴 후 영업점 창구 또는 모바일뱅킹에서 제시 · 인증하는 경우 적용 ④ 엑스포 유치 기원 우대이율 : 1.00%p — 2030년 월드엑스포 부산 유치를 기원하기 위해 2022년, 2023년 해당 연도에 총 2,030좌(연도별 각 1,015좌)를 추첨하여 적용 ▪ 이 상품의 우대이율 중 비대면 채널 가입 우대이율과 상품서비스안내 동의서 징구 우대이율은 서로 중복하여 적용되지 않습니다. ▪ 이 상품의 우대이율은 만기해지시에 적용되며, 중도해지시에는 적용되지 않습니다. ▪ 주거래 우대이율 등 다른 규정에서 정한 우대이율과 중복 적용은 불가합니다.</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>만기이자 산출근거</td><td style='text-align: center; word-wrap: break-word;'>▪ 저축금마다 입금일부터 만기일 전일까지 기간에 대하여 약정이율로 셈한 이자를 합계하여 지급 (원미만 절사) * 자유적립식 이자 계산 예시(1년제 기준, 지속 불입 가정 시)[입금건별 이자계산 산식] 입금금액 X 약정이율 X 일수(납입일~만기일 전일)/365 1회차 입금 (입금금액 × 약정이율 × 이자계산일수(납입일~만기전일)/365 2회차 입금 (입금금액 × 약정이율 × 이자계산일수(납입일~만기전일)/365 3회차 입금 (입금금액 × 약정이율 × 이자계산일수(납입일~만기전일)/365</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>▣ 신규가입일 당시 영업점 및 인터넷 홈페이지에 고시한 조건별</td></tr><tr><td>우대이율 적용</td></tr><tr><td>※ 우대이율 세부 내용</td></tr><tr><td>① 비대면 채널 가입(상품서비스안내 동의) 우대이율 : 0.10%p</td></tr><tr><td>- 비대면 채널을 통해 이 적금을 가입하거나, 창구에서 상품서비스안내에 동의한</td></tr><tr><td>경우 적용</td></tr><tr><td>② 첫 거래 우대이율 : 0.50%p</td></tr><tr><td>- 이 적금 가입일 전일 기준, 최근 3년간 부산은행 예금·적금 신규 가입 이력이</td></tr><tr><td>없는 경우 적용</td></tr><tr><td>우대이율</td></tr><tr><td>③ 엑스포 유치 응원 우대이율 : 0.30%p</td></tr><tr><td>(최대 1.90%p)</td></tr><tr><td>- (사)2030부산월드엑스포 범시민유치위원회 홈페이지(www.2030busanexpo.kr)에서 유치</td></tr><tr><td>응원 한마디를 남긴 후 영업점 창구 또는 모바일뱅킹에서 제시·인증하는 경우 적용</td></tr><tr><td>④ 엑스포 유치 기원 우대이율 : 1.00%p</td></tr><tr><td>- 2030년 월드엑스포 부산 유치를 기원하기 위해 2022년, 2023년 해당 연도에 총 2,030좌</td></tr><tr><td>(연도별 각 1,015좌)를 추첨하여 적용</td></tr><tr><td>☞ 이 상품의 우대이율 중 비대면 채널 가입 우대이율과 상품서비스안내 동의서 징구</td></tr><tr><td>우대이율은 서로 중복하여 적용되지 않습니다.</td></tr><tr><td>☞ 이 상품의 우대이율은 만기해지시에 적용되며, 중도해지시에는 적용되지 않습니다.</td></tr><tr><td>☞ 주거래 우대이율 등 다른 규정에서 정한 우대이율과 중복 적용은 불가합니다.</td></tr><tr><td>▣ 저축금마다 입금일부터 만기일 전일까지 기간에 대하여 약정이율로 셈한</td></tr><tr><td>이자를 합계하여 지급 (원미만 절사)</td></tr><tr><td>* 자유적립식 이자 계산 예시(1년제 기준, 지속 불입 가정 시)</td></tr><tr><td>[입금건별 이자계산 산식] 입금금액 X 약정이율 X 일수(납입일~만기일 전일)/365</td></tr><tr><td>만기이자</td></tr><tr><td>산출근거</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    }
+  ],
+  "relations": []
+}

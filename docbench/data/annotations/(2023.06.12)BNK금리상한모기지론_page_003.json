@@ -1,0 +1,47 @@
+{
+  "doc_id": "(2023.06.12)BNK금리상한모기지론_page_003",
+  "page_info": {
+    "image_path": "(2023.06.12)BNK금리상한모기지론_page_003.png",
+    "source_file": "(2023.06.12)BNK금리상한모기지론.pdf",
+    "page_no": 3,
+    "width": 3508,
+    "height": 2481,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "table",
+      "poly": [
+        714.0,
+        302.0,
+        3350.0,
+        302.0,
+        3350.0,
+        2164.0,
+        714.0,
+        2164.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>※ 최종금리는 기본금리에 가산금리 및 우대금리를 가감하여 산정됩니다. □ 이자 계산방식 ■ 이자, 할인료, 지급보증 수수료는 원금에 해당여신의 연리와 일수를 곱한 후 이를 365일(윤년은 366일)로 나누어 산출하며 할부 상환식대출의 월별이자는 대출원금에 해당대출의 연리를 곱한 다음 12로 나누어 산출합니다.</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>출연료 미적용한 금리)</td></tr><tr><td>※ 최종금리는 기본금리에 가산금리 및 우대금리를 가감하여 산정됩니다.</td></tr><tr><td>□ 이자 계산방식</td></tr><tr><td>￭ 이자, 할인료, 지급보증 수수료는 원금에 해당여신의 연리와 일수를 곱한 후 이를 365일(윤년은 366일)로 나누어 산출하며 할부</td></tr><tr><td>상환식대출의 월별이자는 대출원금에 해당대출의 연리를 곱한 다음 12로 나누어 산출합니다.</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    }
+  ],
+  "relations": []
+}

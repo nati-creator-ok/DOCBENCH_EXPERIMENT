@@ -1,0 +1,1168 @@
+{
+  "doc_id": "10pagesample_page_003",
+  "page_info": {
+    "image_path": "10pagesample_page_003.png",
+    "source_file": "10pagesample.pdf",
+    "page_no": 3,
+    "width": 2488,
+    "height": 3280,
+    "attributes": {
+      "data_source": "",
+      "language": "ko",
+      "layout": "",
+      "special_issues": []
+    }
+  },
+  "layout_dets": [
+    {
+      "anno_id": 1,
+      "category_type": "text_block",
+      "poly": [
+        75.0,
+        3.0,
+        420.0,
+        3.0,
+        420.0,
+        66.0,
+        75.0,
+        66.0
+      ],
+      "order": 1,
+      "ignore": false,
+      "text": "개봉하는곳\n\n이곳을 잡고 천천히 개봉해 주십시오"
+    },
+    {
+      "anno_id": 2,
+      "category_type": "header",
+      "poly": [
+        2081.0,
+        11.0,
+        2440.0,
+        11.0,
+        2440.0,
+        49.0,
+        2081.0,
+        49.0
+      ],
+      "order": 2,
+      "ignore": false,
+      "text": "510152921_0002133_01_01"
+    },
+    {
+      "anno_id": 3,
+      "category_type": "header",
+      "poly": [
+        923.0,
+        21.0,
+        997.0,
+        21.0,
+        997.0,
+        57.0,
+        923.0,
+        57.0
+      ],
+      "order": 3,
+      "ignore": false,
+      "text": "2133"
+    },
+    {
+      "anno_id": 4,
+      "category_type": "text_block",
+      "poly": [
+        104.0,
+        101.0,
+        288.0,
+        101.0,
+        288.0,
+        149.0,
+        104.0,
+        149.0
+      ],
+      "order": 4,
+      "ignore": false,
+      "text": "보내는 사람"
+    },
+    {
+      "anno_id": 5,
+      "category_type": "figure",
+      "poly": [
+        106.0,
+        172.0,
+        333.0,
+        172.0,
+        333.0,
+        251.0,
+        106.0,
+        251.0
+      ],
+      "order": 5,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_106_172_333_251.jpg\" alt=\"Image\" width=\"9%\" />\n\nThe image is too blurry to recognize any text content.\n\n</div>"
+    },
+    {
+      "anno_id": 6,
+      "category_type": "text_block",
+      "poly": [
+        105.0,
+        257.0,
+        817.0,
+        257.0,
+        817.0,
+        302.0,
+        105.0,
+        302.0
+      ],
+      "order": 6,
+      "ignore": false,
+      "text": "서울시 서초구 우면산로 369(우면동,우면산터널)"
+    },
+    {
+      "anno_id": 7,
+      "category_type": "text_block",
+      "poly": [
+        106.0,
+        304.0,
+        713.0,
+        304.0,
+        713.0,
+        348.0,
+        106.0,
+        348.0
+      ],
+      "order": 7,
+      "ignore": false,
+      "text": "TEL:1599-7131 FAX:02-526-8119"
+    },
+    {
+      "anno_id": 8,
+      "category_type": "text_block",
+      "poly": [
+        106.0,
+        355.0,
+        348.0,
+        355.0,
+        348.0,
+        414.0,
+        106.0,
+        414.0
+      ],
+      "order": 8,
+      "ignore": false,
+      "text": "0 6 7 6 6"
+    },
+    {
+      "anno_id": 9,
+      "category_type": "figure",
+      "poly": [
+        1134.0,
+        255.0,
+        1253.0,
+        255.0,
+        1253.0,
+        361.0,
+        1134.0,
+        361.0
+      ],
+      "order": 9,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1134_255_1253_361.jpg\" alt=\"Image\" width=\"4%\" />\n\n반 송\n불 요\n\n</div>"
+    },
+    {
+      "anno_id": 10,
+      "category_type": "text_block",
+      "poly": [
+        2075.0,
+        176.0,
+        2271.0,
+        176.0,
+        2271.0,
+        227.0,
+        2075.0,
+        227.0
+      ],
+      "order": 10,
+      "ignore": false,
+      "text": "우 체 국"
+    },
+    {
+      "anno_id": 11,
+      "category_type": "figure",
+      "poly": [
+        2017.0,
+        99.0,
+        2332.0,
+        99.0,
+        2332.0,
+        414.0,
+        2017.0,
+        414.0
+      ],
+      "order": 11,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_seal_box_2017_99_2332_414.jpg\" alt=\"Image\" width=\"12%\" />\n\n우체국\ne-그린우편\n\n</div>"
+    },
+    {
+      "anno_id": 12,
+      "category_type": "text_block",
+      "poly": [
+        2074.0,
+        288.0,
+        2270.0,
+        288.0,
+        2270.0,
+        335.0,
+        2074.0,
+        335.0
+      ],
+      "order": 12,
+      "ignore": false,
+      "text": "e-그린우편"
+    },
+    {
+      "anno_id": 13,
+      "category_type": "text_block",
+      "poly": [
+        1240.0,
+        549.0,
+        1396.0,
+        549.0,
+        1396.0,
+        598.0,
+        1240.0,
+        598.0
+      ],
+      "order": 13,
+      "ignore": false,
+      "text": "받는 사람"
+    },
+    {
+      "anno_id": 14,
+      "category_type": "text_block",
+      "poly": [
+        125.0,
+        708.0,
+        967.0,
+        708.0,
+        967.0,
+        770.0,
+        125.0,
+        770.0
+      ],
+      "order": 14,
+      "ignore": false,
+      "text": "우면산터널통행료 1차 납부 안내서 재중"
+    },
+    {
+      "anno_id": 15,
+      "category_type": "text_block",
+      "poly": [
+        105.0,
+        835.0,
+        605.0,
+        835.0,
+        605.0,
+        885.0,
+        105.0,
+        885.0
+      ],
+      "order": 15,
+      "ignore": false,
+      "text": "※ 안내문 발송일 : 2025.10.14"
+    },
+    {
+      "anno_id": 16,
+      "category_type": "text_block",
+      "poly": [
+        69.0,
+        1852.0,
+        700.0,
+        1852.0,
+        700.0,
+        2013.0,
+        69.0,
+        2013.0
+      ],
+      "order": 16,
+      "ignore": false,
+      "text": "본 안내문의 내용과 다른 사실(증빙자료)이\n\n있는 경우 안내문 발송일로부터 14일 이내에\n\n이의를 제기 할 수 있습니다."
+    },
+    {
+      "anno_id": 17,
+      "category_type": "text_block",
+      "poly": [
+        1544.0,
+        591.0,
+        2341.0,
+        591.0,
+        2341.0,
+        650.0,
+        1544.0,
+        650.0
+      ],
+      "order": 17,
+      "ignore": false,
+      "text": "서울특별시 영등포구 은행로 22(여의도동)"
+    },
+    {
+      "anno_id": 18,
+      "category_type": "text_block",
+      "poly": [
+        70.0,
+        1677.0,
+        699.0,
+        1677.0,
+        699.0,
+        1837.0,
+        70.0,
+        1837.0
+      ],
+      "order": 18,
+      "ignore": false,
+      "text": "전자센서 및 전산장치에 의해 자동 처리되어 차량번호 인식 등의 착오가 발생 할 수 있습니다."
+    },
+    {
+      "anno_id": 19,
+      "category_type": "text_block",
+      "poly": [
+        2126.0,
+        784.0,
+        2333.0,
+        784.0,
+        2333.0,
+        841.0,
+        2126.0,
+        841.0
+      ],
+      "order": 19,
+      "ignore": false,
+      "text": "07242"
+    },
+    {
+      "anno_id": 20,
+      "category_type": "text_block",
+      "poly": [
+        1569.0,
+        861.0,
+        2334.0,
+        861.0,
+        2334.0,
+        926.0,
+        1569.0,
+        926.0
+      ],
+      "order": 20,
+      "ignore": false,
+      "text": "B1(부천M) 150(영등포) 08 10"
+    },
+    {
+      "anno_id": 21,
+      "category_type": "text_block",
+      "poly": [
+        68.0,
+        2028.0,
+        488.0,
+        2028.0,
+        488.0,
+        2133.0,
+        68.0,
+        2133.0
+      ],
+      "order": 21,
+      "ignore": false,
+      "text": "■미납통행료납부문의\n\n-우면산터널(1599-7131)"
+    },
+    {
+      "anno_id": 22,
+      "category_type": "text_block",
+      "poly": [
+        70.0,
+        1150.0,
+        702.0,
+        1150.0,
+        702.0,
+        1315.0,
+        70.0,
+        1315.0
+      ],
+      "order": 22,
+      "ignore": false,
+      "text": "고객님의 차량이 우면산터널 유료도로를 통과하였으나, 통행요금이 정상 수납되지 않아 미납통행료 납부를 요청합니다."
+    },
+    {
+      "anno_id": 23,
+      "category_type": "text_block",
+      "poly": [
+        70.0,
+        1502.0,
+        700.0,
+        1502.0,
+        700.0,
+        1664.0,
+        70.0,
+        1664.0
+      ],
+      "order": 23,
+      "ignore": false,
+      "text": "기한 내 통행요금을 납부하지 아니할 경우 유료도로법 제20조에 따라 부가통행료(미납 통행료의 5배)가 부과 될 수 있습니다."
+    },
+    {
+      "anno_id": 24,
+      "category_type": "text_block",
+      "poly": [
+        1906.0,
+        716.0,
+        2341.0,
+        716.0,
+        2341.0,
+        776.0,
+        1906.0,
+        776.0
+      ],
+      "order": 24,
+      "ignore": false,
+      "text": "산은캐피탈(주) 귀하"
+    },
+    {
+      "anno_id": 25,
+      "category_type": "text_block",
+      "poly": [
+        71.0,
+        1327.0,
+        698.0,
+        1327.0,
+        698.0,
+        1489.0,
+        71.0,
+        1489.0
+      ],
+      "order": 25,
+      "ignore": false,
+      "text": "미납통행료 납부방법(후면참조)\n\n- 전용계좌이체, 지로납부, 우면산터널 방문\n\n납부 가능"
+    },
+    {
+      "anno_id": 26,
+      "category_type": "title",
+      "poly": [
+        1053.0,
+        1110.0,
+        2166.0,
+        1110.0,
+        2166.0,
+        1180.0,
+        1053.0,
+        1180.0
+      ],
+      "order": 26,
+      "ignore": false,
+      "text": "우면산터널 유료도로 미납통행료(1차)안내"
+    },
+    {
+      "anno_id": 27,
+      "category_type": "text_block",
+      "poly": [
+        763.0,
+        1187.0,
+        1346.0,
+        1187.0,
+        1346.0,
+        1236.0,
+        763.0,
+        1236.0
+      ],
+      "order": 27,
+      "ignore": false,
+      "text": "조회기간:2025.09.10~2025.09.10"
+    },
+    {
+      "anno_id": 28,
+      "category_type": "text_block",
+      "poly": [
+        764.0,
+        1235.0,
+        1139.0,
+        1235.0,
+        1139.0,
+        1282.0,
+        764.0,
+        1282.0
+      ],
+      "order": 28,
+      "ignore": false,
+      "text": "차량번호:323라4578"
+    },
+    {
+      "anno_id": 29,
+      "category_type": "text_block",
+      "poly": [
+        1496.0,
+        1232.0,
+        1848.0,
+        1232.0,
+        1848.0,
+        1279.0,
+        1496.0,
+        1279.0
+      ],
+      "order": 29,
+      "ignore": false,
+      "text": "성명:산은캐피탈(주)"
+    },
+    {
+      "anno_id": 30,
+      "category_type": "table",
+      "poly": [
+        758.0,
+        1282.0,
+        1604.0,
+        1282.0,
+        1604.0,
+        2010.0,
+        758.0,
+        2010.0
+      ],
+      "order": 30,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>번호</td><td style='text-align: center; word-wrap: break-word;'>통행일시</td><td style='text-align: center; word-wrap: break-word;'>통행료</td><td style='text-align: center; word-wrap: break-word;'>부가통행료</td><td style='text-align: center; word-wrap: break-word;'>비고</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>2025.09.10 08:04:16</td><td style='text-align: center; word-wrap: break-word;'>2,500</td><td style='text-align: center; word-wrap: break-word;'>0</td><td style='text-align: center; word-wrap: break-word;'>카드없음</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>3</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>4</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>5</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>6</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>7</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>8</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>9</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>10</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>번호 통행일시 통행료부가통행료 비고</td></tr><tr><td>1 2025.09.10 08:04:16 2,500 0 카드없음</td></tr><tr><td>2</td></tr><tr><td>3</td></tr><tr><td>4</td></tr><tr><td>5</td></tr><tr><td>6</td></tr><tr><td>7</td></tr><tr><td>8</td></tr><tr><td>9</td></tr><tr><td>10</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 31,
+      "category_type": "table",
+      "poly": [
+        1615.0,
+        1277.0,
+        2453.0,
+        1277.0,
+        2453.0,
+        2060.0,
+        1615.0,
+        2060.0
+      ],
+      "order": 31,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>번호</td><td style='text-align: center; word-wrap: break-word;'>통행일시</td><td style='text-align: center; word-wrap: break-word;'>통행료</td><td style='text-align: center; word-wrap: break-word;'>부가통행료</td><td style='text-align: center; word-wrap: break-word;'>비고</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>14</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>15</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>16</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>17</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>18</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>19</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>20</td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td colspan=\"4\">남부함 금액</td><td style='text-align: center; word-wrap: break-word;'>2.500</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>번호 통행일시 통행료 부가통행료 비고</td></tr><tr><td>11</td></tr><tr><td>12</td></tr><tr><td>13</td></tr><tr><td>14</td></tr><tr><td>15</td></tr><tr><td>16</td></tr><tr><td>17</td></tr><tr><td>18</td></tr><tr><td>19</td></tr><tr><td>20</td></tr><tr><td>납부할 금액 2,500</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 32,
+      "category_type": "text_block",
+      "poly": [
+        781.0,
+        2101.0,
+        1789.0,
+        2101.0,
+        1789.0,
+        2156.0,
+        781.0,
+        2156.0
+      ],
+      "order": 32,
+      "ignore": false,
+      "text": "고객 전용 입금계좌:(기업은행) 343-000498-97-842"
+    },
+    {
+      "anno_id": 33,
+      "category_type": "text_block",
+      "poly": [
+        3.0,
+        2211.0,
+        184.0,
+        2211.0,
+        184.0,
+        2280.0,
+        3.0,
+        2280.0
+      ],
+      "order": 33,
+      "ignore": false,
+      "text": "OCR"
+    },
+    {
+      "anno_id": 34,
+      "category_type": "figure",
+      "poly": [
+        206.0,
+        2201.0,
+        299.0,
+        2201.0,
+        299.0,
+        2291.0,
+        206.0,
+        2291.0
+      ],
+      "order": 34,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_206_2201_299_2291.jpg\" alt=\"Image\" width=\"3%\" />\n\n⑨\n\n</div>"
+    },
+    {
+      "anno_id": 35,
+      "category_type": "text_block",
+      "poly": [
+        302.0,
+        2207.0,
+        667.0,
+        2207.0,
+        667.0,
+        2276.0,
+        302.0,
+        2276.0
+      ],
+      "order": 35,
+      "ignore": false,
+      "text": "지로영수증(고객용)\n\n금융결제원승인\n\n제117802호"
+    },
+    {
+      "anno_id": 36,
+      "category_type": "text_block",
+      "poly": [
+        690.0,
+        2227.0,
+        945.0,
+        2227.0,
+        945.0,
+        2313.0,
+        690.0,
+        2313.0
+      ],
+      "order": 36,
+      "ignore": false,
+      "text": "금융결제원승인\n제117802호"
+    },
+    {
+      "anno_id": 37,
+      "category_type": "figure",
+      "poly": [
+        1164.0,
+        2200.0,
+        1258.0,
+        2200.0,
+        1258.0,
+        2292.0,
+        1164.0,
+        2292.0
+      ],
+      "order": 37,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1164_2200_1258_2292.jpg\" alt=\"Image\" width=\"3%\" />\n\n⑨\n\n</div>"
+    },
+    {
+      "anno_id": 38,
+      "category_type": "text_block",
+      "poly": [
+        1310.0,
+        2208.0,
+        1848.0,
+        2208.0,
+        1848.0,
+        2275.0,
+        1310.0,
+        2275.0
+      ],
+      "order": 38,
+      "ignore": false,
+      "text": "지로통지서(금융기관용)"
+    },
+    {
+      "anno_id": 39,
+      "category_type": "text_block",
+      "poly": [
+        2055.0,
+        2224.0,
+        2300.0,
+        2224.0,
+        2300.0,
+        2284.0,
+        2055.0,
+        2284.0
+      ],
+      "order": 39,
+      "ignore": false,
+      "text": "전자납부가능"
+    },
+    {
+      "anno_id": 40,
+      "category_type": "text_block",
+      "poly": [
+        16.0,
+        2358.0,
+        616.0,
+        2358.0,
+        616.0,
+        2437.0,
+        16.0,
+        2437.0
+      ],
+      "order": 40,
+      "ignore": false,
+      "text": "지로번호6419815"
+    },
+    {
+      "anno_id": 41,
+      "category_type": "figure",
+      "poly": [
+        707.0,
+        2350.0,
+        947.0,
+        2350.0,
+        947.0,
+        2452.0,
+        707.0,
+        2452.0
+      ],
+      "order": 41,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_707_2350_947_2452.jpg\" alt=\"Image\" width=\"9%\" />\n\nOCR\n\n</div>"
+    },
+    {
+      "anno_id": 42,
+      "category_type": "figure",
+      "poly": [
+        2353.0,
+        2249.0,
+        2414.0,
+        2249.0,
+        2414.0,
+        2308.0,
+        2353.0,
+        2308.0
+      ],
+      "order": 42,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_2353_2249_2414_2308.jpg\" alt=\"Image\" width=\"2%\" />\n\n⊕\n\n</div>"
+    },
+    {
+      "anno_id": 43,
+      "category_type": "text_block",
+      "poly": [
+        1035.0,
+        2352.0,
+        1659.0,
+        2352.0,
+        1659.0,
+        2438.0,
+        1035.0,
+        2438.0
+      ],
+      "order": 43,
+      "ignore": false,
+      "text": "지로번호 6419815"
+    },
+    {
+      "anno_id": 44,
+      "category_type": "text_block",
+      "poly": [
+        2136.0,
+        2358.0,
+        2453.0,
+        2358.0,
+        2453.0,
+        2431.0,
+        2136.0,
+        2431.0
+      ],
+      "order": 44,
+      "ignore": false,
+      "text": "2,500원"
+    },
+    {
+      "anno_id": 45,
+      "category_type": "text_block",
+      "poly": [
+        1724.0,
+        2369.0,
+        1813.0,
+        2369.0,
+        1813.0,
+        2422.0,
+        1724.0,
+        2422.0
+      ],
+      "order": 45,
+      "ignore": false,
+      "text": "금액"
+    },
+    {
+      "anno_id": 46,
+      "category_type": "table",
+      "poly": [
+        1.0,
+        2516.0,
+        665.0,
+        2516.0,
+        665.0,
+        2969.0,
+        1.0,
+        2969.0
+      ],
+      "order": 46,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>금액</td><td style='text-align: center; word-wrap: break-word;'>2,500원</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>성 명</td><td style='text-align: center; word-wrap: break-word;'>산은캐피탈(주)</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>차량번호</td><td style='text-align: center; word-wrap: break-word;'>323라4578</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>조회기간</td><td style='text-align: center; word-wrap: break-word;'>2025.09.10~2025.09.10</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>문 의 처</td><td style='text-align: center; word-wrap: break-word;'>☎ 1599-7131</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>납부기한</td><td style='text-align: center; word-wrap: break-word;'>2025-10-29</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>금액 2,500원</td></tr><tr><td>성 명 산은캐피탈(주)</td></tr><tr><td>차량번호 323라4578</td></tr><tr><td>조회기간 2025.09.10~2025.09.10</td></tr><tr><td>문의처 ក1599-7131</td></tr><tr><td>납부기한 2025-10-29</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 47,
+      "category_type": "text_block",
+      "poly": [
+        2.0,
+        3057.0,
+        367.0,
+        3057.0,
+        367.0,
+        3139.0,
+        2.0,
+        3139.0
+      ],
+      "order": 47,
+      "ignore": false,
+      "text": "※금융기관의 수납인이 없으면\n\n무효입니다."
+    },
+    {
+      "anno_id": 48,
+      "category_type": "text_block",
+      "poly": [
+        1.0,
+        2981.0,
+        342.0,
+        2981.0,
+        342.0,
+        3033.0,
+        1.0,
+        3033.0
+      ],
+      "order": 48,
+      "ignore": false,
+      "text": "위 금액을 정히 영수함."
+    },
+    {
+      "anno_id": 49,
+      "category_type": "text_block",
+      "poly": [
+        1987.0,
+        2559.0,
+        2359.0,
+        2559.0,
+        2359.0,
+        2606.0,
+        1987.0,
+        2606.0
+      ],
+      "order": 49,
+      "ignore": false,
+      "text": "+25001< <11<"
+    },
+    {
+      "anno_id": 50,
+      "category_type": "text_block",
+      "poly": [
+        902.0,
+        2490.0,
+        1030.0,
+        2490.0,
+        1030.0,
+        2529.0,
+        902.0,
+        2529.0
+      ],
+      "order": 50,
+      "ignore": false,
+      "text": "지로변호"
+    },
+    {
+      "anno_id": 51,
+      "category_type": "text_block",
+      "poly": [
+        150.0,
+        3162.0,
+        632.0,
+        3162.0,
+        632.0,
+        3212.0,
+        150.0,
+        3212.0
+      ],
+      "order": 51,
+      "ignore": false,
+      "text": "우면산인프라웨이(주) 대표-이"
+    },
+    {
+      "anno_id": 52,
+      "category_type": "figure",
+      "poly": [
+        40.0,
+        3165.0,
+        151.0,
+        3165.0,
+        151.0,
+        3213.0,
+        40.0,
+        3213.0
+      ],
+      "order": 52,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_40_3165_151_3213.jpg\" alt=\"Image\" width=\"4%\" />\n\nThe image is too blurry to recognize any text content.\n\n</div>"
+    },
+    {
+      "anno_id": 53,
+      "category_type": "text_block",
+      "poly": [
+        1274.0,
+        2489.0,
+        1635.0,
+        2489.0,
+        1635.0,
+        2526.0,
+        1274.0,
+        2526.0
+      ],
+      "order": 53,
+      "ignore": false,
+      "text": "고 객 조 회 번 호"
+    },
+    {
+      "anno_id": 54,
+      "category_type": "text_block",
+      "poly": [
+        851.0,
+        2562.0,
+        1133.0,
+        2562.0,
+        1133.0,
+        2611.0,
+        851.0,
+        2611.0
+      ],
+      "order": 54,
+      "ignore": false,
+      "text": "<6419815+"
+    },
+    {
+      "anno_id": 55,
+      "category_type": "text_block",
+      "poly": [
+        1352.0,
+        2564.0,
+        1810.0,
+        2564.0,
+        1810.0,
+        2608.0,
+        1352.0,
+        2608.0
+      ],
+      "order": 55,
+      "ignore": false,
+      "text": "+8136936657901+"
+    },
+    {
+      "anno_id": 56,
+      "category_type": "text_block",
+      "poly": [
+        1339.0,
+        2719.0,
+        1582.0,
+        2719.0,
+        1582.0,
+        2774.0,
+        1339.0,
+        2774.0
+      ],
+      "order": 56,
+      "ignore": false,
+      "text": "전자납부번호"
+    },
+    {
+      "anno_id": 57,
+      "category_type": "text_block",
+      "poly": [
+        824.0,
+        2632.0,
+        2343.0,
+        2632.0,
+        2343.0,
+        2676.0,
+        824.0,
+        2676.0
+      ],
+      "order": 57,
+      "ignore": false,
+      "text": "대명ITS(02)818-7598*이종이는『컴퓨터로 처리되므로 구겨지거나 위 난이 더럽혀지지 않도록 주의하여 주십시오."
+    },
+    {
+      "anno_id": 58,
+      "category_type": "text_block",
+      "poly": [
+        1615.0,
+        2710.0,
+        2134.0,
+        2710.0,
+        2134.0,
+        2766.0,
+        1615.0,
+        2766.0
+      ],
+      "order": 58,
+      "ignore": false,
+      "text": "34300049897842"
+    },
+    {
+      "anno_id": 59,
+      "category_type": "text_block",
+      "poly": [
+        699.0,
+        2795.0,
+        2125.0,
+        2795.0,
+        2125.0,
+        2897.0,
+        699.0,
+        2897.0
+      ],
+      "order": 59,
+      "ignore": false,
+      "text": "【납부장소】인터넷지로(www.giro.or.kr), 무인수납기, 전 은행, 농협, 수협, 우체국, 새마을금고, 신용협동조합, 상호저축은행,\n\n산림조합중앙회, 금융투자회사(증권사)\n\n남부기한 경과 시 지로 입금이 되지 않습니다"
+    },
+    {
+      "anno_id": 60,
+      "category_type": "text_block",
+      "poly": [
+        701.0,
+        2868.0,
+        1277.0,
+        2868.0,
+        1277.0,
+        2910.0,
+        701.0,
+        2910.0
+      ],
+      "order": 60,
+      "ignore": false,
+      "text": "※ 납부기한 경과 시 지로 입금이 되지 않습니다."
+    },
+    {
+      "anno_id": 61,
+      "category_type": "table",
+      "poly": [
+        705.0,
+        2910.0,
+        2088.0,
+        2910.0,
+        2088.0,
+        3094.0,
+        705.0,
+        3094.0
+      ],
+      "order": 61,
+      "ignore": false,
+      "text": "<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>성 명</td><td style='text-align: center; word-wrap: break-word;'>산은캐피탈(주)</td><td style='text-align: center; word-wrap: break-word;'>조 회 기 간</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>차량 번호</td><td style='text-align: center; word-wrap: break-word;'>323라4578</td><td style='text-align: center; word-wrap: break-word;'>2025.09.10~2025.09.10</td></tr><tr><td colspan=\"2\">고객 전용 입금계좌 : (기업은행)</td><td style='text-align: center; word-wrap: break-word;'>343-000498-97-842</td></tr></table>",
+      "html": "<table border=\"1\"><tr><td>성 명 산은캐피탈(주)</td><td>조회기간</td></tr><tr><td>차량번호 323라4578</td><td>2025.09.10~2025.09.10</td></tr><tr><td>고객 전용입금계좌: (기업은행)</td><td>343-000498-97-842</td></tr></table>",
+      "attribute": {
+        "table_layout": "horizontal",
+        "with_span": false,
+        "line": "fewer_line",
+        "language": "table_korean",
+        "include_equation": false,
+        "include_photo": false,
+        "include_background": false,
+        "with_structured_text": false
+      }
+    },
+    {
+      "anno_id": 62,
+      "category_type": "text_block",
+      "poly": [
+        1170.0,
+        3123.0,
+        1808.0,
+        3123.0,
+        1808.0,
+        3174.0,
+        1170.0,
+        3174.0
+      ],
+      "order": 62,
+      "ignore": false,
+      "text": "우면산인프라웨이(주) 대표 이 사"
+    },
+    {
+      "anno_id": 63,
+      "category_type": "figure",
+      "poly": [
+        1792.0,
+        3098.0,
+        1894.0,
+        3098.0,
+        1894.0,
+        3196.0,
+        1792.0,
+        3196.0
+      ],
+      "order": 63,
+      "ignore": false,
+      "text": "<div style=\"text-align: center;\"><img src=\"imgs/img_in_image_box_1792_3098_1894_3196.jpg\" alt=\"Image\" width=\"4%\" />\n\n1\n\n</div>"
+    },
+    {
+      "anno_id": 64,
+      "category_type": "text_block",
+      "poly": [
+        2183.0,
+        3045.0,
+        2340.0,
+        3045.0,
+        2340.0,
+        3099.0,
+        2183.0,
+        3099.0
+      ],
+      "order": 64,
+      "ignore": false,
+      "text": "수납인"
+    },
+    {
+      "anno_id": 65,
+      "category_type": "text_block",
+      "poly": [
+        408.21,
+        3050.77,
+        602.9,
+        3050.77,
+        602.9,
+        3107.29,
+        408.21,
+        3107.29
+      ],
+      "order": 65,
+      "ignore": false,
+      "text": "수납인"
+    }
+  ],
+  "relations": []
+}
